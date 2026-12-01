@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-28T10:09:52.471072+08:00",
+  "generated_at": "2026-12-01T19:53:24.718135+08:00",
   "static_as_of": "2026-10-24",
-  "market_as_of": "2026-11-27",
+  "market_as_of": "2026-11-30",
   "activity_rules": {
     "version": 2,
     "turnover_multiple": 1.5,
     "increase_quantile": 0.95,
     "source": "https://openapi.futunn.com/futu-api-doc/quote/request-history-kline.html"
   },
-  "earnings_checked_on": "2026-11-28",
+  "earnings_checked_on": "2026-12-01",
   "earnings_source": "Futu OpenD · get_financials_earnings_price_move",
   "source_url": "https://futu.feishu.link/app/app_4kbd9d47b1753",
   "source_section": "② 站内热门持仓标的 · 历史聚合",
@@ -93,7 +93,7 @@
       "timeline_start": "2024-01-01",
       "latest_article": "2026-10-22",
       "price_start": "2024-01-02",
-      "price_end": "2026-11-27",
+      "price_end": "2026-11-30",
       "pre_ipo": false,
       "pre_ipo_through": null,
       "series": [
@@ -8856,6 +8856,18 @@
           "ema200": 198.639,
           "trend_score": 19.7,
           "trend_score_limited": false
+        },
+        {
+          "date": "2026-11-30",
+          "open": 147.32,
+          "high": 153.467,
+          "low": 146.875,
+          "close": 152.55,
+          "ema20": 166.367,
+          "ema50": 188.312,
+          "ema200": 198.18,
+          "trend_score": 17.3,
+          "trend_score_limited": false
         }
       ],
       "articles": [
@@ -12372,7 +12384,7 @@
           "trend_score_limited": false
         },
         {
-          "date": "2026-11-20",
+          "date": "2026-11-19",
           "kind": "breakdown",
           "kind_label": "跌破关键位置",
           "direction": -1,
@@ -12382,6 +12394,48 @@
           ],
           "severity": 3,
           "related_kinds": [
+            "breakdown"
+          ],
+          "article_window": {
+            "articles": 0,
+            "securities_trades": 0,
+            "site_share": 0,
+            "segments": {
+              "before": {
+                "articles": 0,
+                "securities_trades": 0,
+                "site_share": 0
+              },
+              "during": {
+                "articles": 0,
+                "securities_trades": 0,
+                "site_share": 0
+              },
+              "after": {
+                "articles": 0,
+                "securities_trades": 0,
+                "site_share": 0
+              }
+            },
+            "article_rows": []
+          },
+          "close": 145.98,
+          "trend_score": 10.4,
+          "trend_score_limited": false
+        },
+        {
+          "date": "2026-11-20",
+          "kind": "pivot",
+          "kind_label": "可能的顶部/底部",
+          "direction": 1,
+          "title": "历史确认的可能底部；跌破近20日支撑位",
+          "reasons": [
+            "9日局部低点；RSI 15；随后5个交易日最多反弹 31.5%",
+            "收盘低于此前20日最低价 1% 以上"
+          ],
+          "severity": 3,
+          "related_kinds": [
+            "pivot",
             "breakdown"
           ],
           "article_window": {
@@ -12765,7 +12819,7 @@
           "performance_percentile": 0.3438,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.689,
+          "price_percentile": 0.6895,
           "technical_positions": [
             "EMA20/EMA50 附近"
           ],
@@ -12795,7 +12849,7 @@
           "performance_percentile": 0.2344,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.7,
+          "price_percentile": 0.7004,
           "technical_positions": [
             "EMA20/EMA50 附近"
           ],
@@ -12825,7 +12879,7 @@
           "performance_percentile": 0.6562,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7274,
+          "price_percentile": 0.7278,
           "technical_positions": [
             "EMA20/EMA50 附近",
             "可用均线上方",
@@ -12857,7 +12911,7 @@
           "performance_percentile": 0.7812,
           "performance_label": "高表现",
           "ema_state": "mixed",
-          "price_percentile": 0.6699,
+          "price_percentile": 0.6703,
           "technical_positions": [
             "EMA20/EMA50 附近"
           ],
@@ -12920,7 +12974,7 @@
           "performance_percentile": 0.2031,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.5849,
+          "price_percentile": 0.5855,
           "technical_positions": [
             "EMA200 附近",
             "邻近：趋势评分骤降 22.8 分"
@@ -12951,7 +13005,7 @@
           "performance_percentile": 0.6875,
           "performance_label": "中上表现",
           "ema_state": "mixed",
-          "price_percentile": 0.6274,
+          "price_percentile": 0.6279,
           "technical_positions": [
             "EMA20 附近",
             "邻近：向上突破 EMA200"
@@ -12982,7 +13036,7 @@
           "performance_percentile": 0.3125,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.6055,
+          "price_percentile": 0.606,
           "technical_positions": [
             "EMA20/EMA50 附近",
             "邻近：跌破近20日支撑位"
@@ -13013,7 +13067,7 @@
           "performance_percentile": 0.2969,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.6205,
+          "price_percentile": 0.6211,
           "technical_positions": [
             "EMA20/EMA50 附近",
             "邻近：趋势评分跃升 16.3 分"
@@ -13044,7 +13098,7 @@
           "performance_percentile": 0.0469,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.8356,
+          "price_percentile": 0.8358,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -13076,7 +13130,7 @@
           "performance_percentile": 0.125,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.826,
+          "price_percentile": 0.8263,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位"
@@ -13107,7 +13161,7 @@
           "performance_percentile": 0.7188,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9,
+          "price_percentile": 0.9001,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -13139,7 +13193,7 @@
           "performance_percentile": 0.7344,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.8877,
+          "price_percentile": 0.8878,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位"
@@ -13170,7 +13224,7 @@
           "performance_percentile": 0.8281,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9123,
+          "price_percentile": 0.9124,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位"
@@ -13364,7 +13418,7 @@
           "performance_percentile": 0.7031,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9671,
+          "price_percentile": 0.9672,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -13418,7 +13472,7 @@
           "performance_percentile": 0.7969,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9452,
+          "price_percentile": 0.9453,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位"
@@ -13502,7 +13556,7 @@
           "performance_percentile": 0.9688,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9411,
+          "price_percentile": 0.9412,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位"
@@ -13599,7 +13653,7 @@
           "performance_percentile": 0.9531,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9137,
+          "price_percentile": 0.9138,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方",
@@ -13653,7 +13707,7 @@
           "performance_percentile": 0.5781,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9616,
+          "price_percentile": 0.9617,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -13707,7 +13761,7 @@
           "performance_percentile": 0.8906,
           "performance_label": "高表现",
           "ema_state": "mixed",
-          "price_percentile": 0.9082,
+          "price_percentile": 0.9083,
           "technical_positions": [
             "EMA20 附近",
             "文章区间价格高位",
@@ -13739,7 +13793,7 @@
           "performance_percentile": 0.9219,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9356,
+          "price_percentile": 0.9357,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方",
@@ -13783,7 +13837,7 @@
           "performance_percentile": 0.2656,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.8712,
+          "price_percentile": 0.8714,
           "technical_positions": [
             "EMA50 附近",
             "文章区间价格高位",
@@ -13815,7 +13869,7 @@
           "performance_percentile": 0.9062,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.8973,
+          "price_percentile": 0.8974,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方",
@@ -13848,7 +13902,7 @@
           "performance_percentile": 0.2188,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.8507,
+          "price_percentile": 0.8509,
           "technical_positions": [
             "EMA50 附近",
             "文章区间价格高位",
@@ -13880,7 +13934,7 @@
           "performance_percentile": 0.9375,
           "performance_label": "高表现",
           "ema_state": "mixed",
-          "price_percentile": 0.8219,
+          "price_percentile": 0.8222,
           "technical_positions": [
             "文章区间价格高位",
             "邻近：向下跌破 EMA50；向下跌破 EMA20"
@@ -13911,7 +13965,7 @@
           "performance_percentile": 0.0938,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.8041,
+          "price_percentile": 0.8044,
           "technical_positions": [
             "文章区间价格高位",
             "邻近：向下跌破 EMA50；向下跌破 EMA20"
@@ -13942,7 +13996,7 @@
           "performance_percentile": 0.1094,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.7986,
+          "price_percentile": 0.7989,
           "technical_positions": [
             "文章区间价格高位",
             "邻近：趋势评分骤降 16.5 分"
@@ -13973,7 +14027,7 @@
           "performance_percentile": 0.5469,
           "performance_label": "中上表现",
           "ema_state": "mixed",
-          "price_percentile": 0.8288,
+          "price_percentile": 0.829,
           "technical_positions": [
             "文章区间价格高位",
             "邻近：趋势评分骤降 16.5 分"
@@ -14026,7 +14080,7 @@
           "performance_percentile": 0.5156,
           "performance_label": "中上表现",
           "ema_state": "mixed",
-          "price_percentile": 0.7959,
+          "price_percentile": 0.7962,
           "technical_positions": [
             "文章区间价格高位",
             "邻近：趋势评分骤降 16.5 分"
@@ -14057,7 +14111,7 @@
           "performance_percentile": 0.5625,
           "performance_label": "中上表现",
           "ema_state": "mixed",
-          "price_percentile": 0.8438,
+          "price_percentile": 0.844,
           "technical_positions": [
             "EMA20/EMA50 附近",
             "文章区间价格高位"
@@ -14099,7 +14153,7 @@
           "performance_percentile": 0.0156,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.8452,
+          "price_percentile": 0.8454,
           "technical_positions": [
             "EMA20/EMA50 附近",
             "文章区间价格高位",
@@ -14131,7 +14185,7 @@
           "performance_percentile": 0.0781,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.8466,
+          "price_percentile": 0.8468,
           "technical_positions": [
             "EMA20/EMA50 附近",
             "文章区间价格高位",
@@ -14163,7 +14217,7 @@
           "performance_percentile": 0.8438,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.8918,
+          "price_percentile": 0.8919,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -14217,7 +14271,7 @@
           "performance_percentile": 0.1875,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.8082,
+          "price_percentile": 0.8085,
           "technical_positions": [
             "文章区间价格高位",
             "邻近：向下跌破 EMA50；向下跌破 EMA20"
@@ -14248,7 +14302,7 @@
           "performance_percentile": 0.5,
           "performance_label": "中上表现",
           "ema_state": "mixed",
-          "price_percentile": 0.811,
+          "price_percentile": 0.8112,
           "technical_positions": [
             "文章区间价格高位",
             "邻近：向下跌破 EMA50；向下跌破 EMA20"
@@ -14290,7 +14344,7 @@
           "performance_percentile": 0.25,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.8589,
+          "price_percentile": 0.8591,
           "technical_positions": [
             "EMA50 附近",
             "可用均线上方",
@@ -14323,7 +14377,7 @@
           "performance_percentile": 0.5938,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.937,
+          "price_percentile": 0.9371,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -14366,7 +14420,7 @@
           "performance_percentile": 0.0312,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9288,
+          "price_percentile": 0.9289,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位"
@@ -14397,7 +14451,7 @@
           "performance_percentile": 0.2812,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.926,
+          "price_percentile": 0.9261,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位"
@@ -14523,7 +14577,7 @@
           "performance_percentile": 0.1719,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9438,
+          "price_percentile": 0.9439,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -14566,7 +14620,7 @@
           "performance_percentile": 0.6406,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9301,
+          "price_percentile": 0.9302,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方",
@@ -14621,7 +14675,7 @@
           "performance_percentile": 0.8125,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9205,
+          "price_percentile": 0.9207,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方",
@@ -14654,7 +14708,7 @@
           "performance_percentile": 0.625,
           "performance_label": "中上表现",
           "ema_state": "mixed",
-          "price_percentile": 0.8726,
+          "price_percentile": 0.8728,
           "technical_positions": [
             "EMA50 附近",
             "文章区间价格高位",
@@ -14719,7 +14773,7 @@
           "performance_percentile": 0.6719,
           "performance_label": "中上表现",
           "ema_state": "mixed",
-          "price_percentile": 0.9014,
+          "price_percentile": 0.9015,
           "technical_positions": [
             "EMA20/EMA50 附近",
             "文章区间价格高位",
@@ -14784,7 +14838,7 @@
           "performance_percentile": 0.75,
           "performance_label": "高表现",
           "ema_state": "mixed",
-          "price_percentile": 0.8795,
+          "price_percentile": 0.8796,
           "technical_positions": [
             "EMA50 附近",
             "文章区间价格高位",
@@ -14936,7 +14990,7 @@
           "performance_percentile": 0.3281,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9288,
+          "price_percentile": 0.9289,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方",
@@ -14980,7 +15034,7 @@
           "performance_percentile": 0.4688,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9479,
+          "price_percentile": 0.948,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位"
@@ -15011,7 +15065,7 @@
           "performance_percentile": 0.3906,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9233,
+          "price_percentile": 0.9234,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方",
@@ -15116,7 +15170,7 @@
           "performance_percentile": 0.1406,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.9342,
+          "price_percentile": 0.9343,
           "technical_positions": [
             "EMA20/EMA50 附近",
             "文章区间价格高位"
@@ -15147,7 +15201,7 @@
           "performance_percentile": 0.4062,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.9329,
+          "price_percentile": 0.933,
           "technical_positions": [
             "EMA20/EMA50 附近",
             "文章区间价格高位",
@@ -15179,7 +15233,7 @@
           "performance_percentile": 0.0625,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.9329,
+          "price_percentile": 0.933,
           "technical_positions": [
             "EMA20/EMA50 附近",
             "文章区间价格高位",
@@ -15347,7 +15401,7 @@
           "performance_percentile": 0.4375,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.9219,
+          "price_percentile": 0.922,
           "technical_positions": [
             "文章区间价格高位",
             "邻近：趋势评分骤降 21.8 分"
@@ -15378,7 +15432,7 @@
           "performance_percentile": 0.4219,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.8959,
+          "price_percentile": 0.896,
           "technical_positions": [
             "文章区间价格高位",
             "邻近：趋势评分骤降 21.8 分"
@@ -15401,12 +15455,12 @@
         }
       ],
       "holder_psychology": {
-        "as_of": "2026-11-27",
-        "close": 150.49,
-        "trend_score": 19.7,
-        "return_5d": 0.0309,
-        "return_20d": -0.2957,
-        "price_percentile": 0.5123,
+        "as_of": "2026-11-30",
+        "close": 152.55,
+        "trend_score": 17.3,
+        "return_5d": 0.2152,
+        "return_20d": -0.2545,
+        "price_percentile": 0.5144,
         "ema_state": "below_all",
         "near_emas": [],
         "regime": "低位/弱势防守",
@@ -23770,7 +23824,14 @@
             "abnormal": false,
             "relative": false,
             "absolute": false,
-            "events": []
+            "events": [
+              {
+                "title": "跌破近20日支撑位",
+                "category": "技术事件",
+                "url": null,
+                "announce": null
+              }
+            ]
           },
           {
             "date": "2026-11-20",
@@ -23783,7 +23844,7 @@
             "absolute": true,
             "events": [
               {
-                "title": "跌破近20日支撑位",
+                "title": "历史确认的可能底部；跌破近20日支撑位",
                 "category": "技术事件",
                 "url": null,
                 "announce": null
@@ -23836,6 +23897,17 @@
             "baseline": 55167799802.0,
             "ratio": 0.5013,
             "change": 0.007971,
+            "abnormal": false,
+            "relative": false,
+            "absolute": false,
+            "events": []
+          },
+          {
+            "date": "2026-11-30",
+            "amount": 42668249570.0,
+            "baseline": 55167799802.0,
+            "ratio": 0.7734,
+            "change": 0.013689,
             "abnormal": false,
             "relative": false,
             "absolute": false,
@@ -26313,14 +26385,14 @@
           "samples": 84,
           "median": 1.2287,
           "shock_rate": 0.32142857142857145,
-          "baseline_rate": 0.12054794520547946
+          "baseline_rate": 0.12038303693570451
         },
         "study": [
           {
             "label": "全部交易日",
-            "samples": 730,
-            "median": 0.9956,
-            "abnormal_rate": 0.12054794520547946
+            "samples": 731,
+            "median": 0.9953,
+            "abnormal_rate": 0.12038303693570451
           },
           {
             "label": "公司财报反应日",
@@ -26403,7 +26475,7 @@
       "timeline_start": "2026-03-26",
       "latest_article": "2026-10-22",
       "price_start": "2026-06-12",
-      "price_end": "2026-11-27",
+      "price_end": "2026-11-30",
       "pre_ipo": true,
       "pre_ipo_through": "2026-06-11",
       "series": [
@@ -27809,6 +27881,18 @@
           "ema50": 141.735,
           "ema200": null,
           "trend_score": 68.2,
+          "trend_score_limited": false
+        },
+        {
+          "date": "2026-11-30",
+          "open": 131.435,
+          "high": 138.5,
+          "low": 130.06,
+          "close": 137.92,
+          "ema20": 136.938,
+          "ema50": 141.585,
+          "ema200": null,
+          "trend_score": 74.1,
           "trend_score_limited": false
         }
       ],
@@ -30608,7 +30692,7 @@
           "performance_percentile": 1.0,
           "performance_label": "高表现",
           "ema_state": "no_price",
-          "price_percentile": 0.8974,
+          "price_percentile": 0.8983,
           "technical_positions": [
             "文章区间价格高位",
             "邻近：单日上涨 19.6%"
@@ -30800,7 +30884,7 @@
           "performance_percentile": 0.875,
           "performance_label": "高表现",
           "ema_state": "no_price",
-          "price_percentile": 0.9829,
+          "price_percentile": 0.9831,
           "technical_positions": [
             "文章区间价格高位",
             "邻近：单日上涨 19.6%"
@@ -30864,7 +30948,7 @@
           "performance_percentile": 0.125,
           "performance_label": "普通表现",
           "ema_state": "no_price",
-          "price_percentile": 0.8376,
+          "price_percentile": 0.839,
           "technical_positions": [
             "文章区间价格高位",
             "邻近：单日下跌 16.4%"
@@ -30895,7 +30979,7 @@
           "performance_percentile": 0.6458,
           "performance_label": "中上表现",
           "ema_state": "no_price",
-          "price_percentile": 0.9316,
+          "price_percentile": 0.9322,
           "technical_positions": [
             "文章区间价格高位",
             "邻近：单日上涨 7.2%"
@@ -30926,7 +31010,7 @@
           "performance_percentile": 0.75,
           "performance_label": "高表现",
           "ema_state": "no_price",
-          "price_percentile": 0.9487,
+          "price_percentile": 0.9492,
           "technical_positions": [
             "文章区间价格高位",
             "邻近：单日上涨 7.2%"
@@ -30957,7 +31041,7 @@
           "performance_percentile": 0.8125,
           "performance_label": "高表现",
           "ema_state": "no_price",
-          "price_percentile": 0.8803,
+          "price_percentile": 0.8814,
           "technical_positions": [
             "文章区间价格高位"
           ],
@@ -30998,7 +31082,7 @@
           "performance_percentile": 0.7083,
           "performance_label": "中上表现",
           "ema_state": "no_price",
-          "price_percentile": 0.6496,
+          "price_percentile": 0.6525,
           "technical_positions": [
             "均线结构与文章区间位置中性"
           ],
@@ -31028,7 +31112,7 @@
           "performance_percentile": 0.2917,
           "performance_label": "普通表现",
           "ema_state": "below_all",
-          "price_percentile": 0.265,
+          "price_percentile": 0.2627,
           "technical_positions": [
             "可用均线下方"
           ],
@@ -31058,7 +31142,7 @@
           "performance_percentile": 0.0417,
           "performance_label": "普通表现",
           "ema_state": "below_all",
-          "price_percentile": 0.1111,
+          "price_percentile": 0.1102,
           "technical_positions": [
             "可用均线下方",
             "文章区间价格低位",
@@ -31090,7 +31174,7 @@
           "performance_percentile": 0.1458,
           "performance_label": "普通表现",
           "ema_state": "below_all",
-          "price_percentile": 0.0769,
+          "price_percentile": 0.0763,
           "technical_positions": [
             "可用均线下方",
             "文章区间价格低位",
@@ -31122,7 +31206,7 @@
           "performance_percentile": 0.0833,
           "performance_label": "普通表现",
           "ema_state": "below_all",
-          "price_percentile": 0.0427,
+          "price_percentile": 0.0424,
           "technical_positions": [
             "可用均线下方",
             "文章区间价格低位"
@@ -31153,7 +31237,7 @@
           "performance_percentile": 0.5,
           "performance_label": "中上表现",
           "ema_state": "below_all",
-          "price_percentile": 0.0855,
+          "price_percentile": 0.0847,
           "technical_positions": [
             "可用均线下方",
             "文章区间价格低位"
@@ -31184,7 +31268,7 @@
           "performance_percentile": 0.7292,
           "performance_label": "中上表现",
           "ema_state": "below_all",
-          "price_percentile": 0.0256,
+          "price_percentile": 0.0254,
           "technical_positions": [
             "可用均线下方",
             "文章区间价格低位"
@@ -31215,7 +31299,7 @@
           "performance_percentile": 0.3125,
           "performance_label": "普通表现",
           "ema_state": "below_all",
-          "price_percentile": 0.0513,
+          "price_percentile": 0.0508,
           "technical_positions": [
             "可用均线下方",
             "文章区间价格低位"
@@ -31257,7 +31341,7 @@
           "performance_percentile": 0.6875,
           "performance_label": "中上表现",
           "ema_state": "below_all",
-          "price_percentile": 0.1368,
+          "price_percentile": 0.1356,
           "technical_positions": [
             "EMA20 附近",
             "可用均线下方",
@@ -31353,7 +31437,7 @@
           "performance_percentile": 0.5417,
           "performance_label": "中上表现",
           "ema_state": "below_all",
-          "price_percentile": 0.0598,
+          "price_percentile": 0.0593,
           "technical_positions": [
             "可用均线下方",
             "文章区间价格低位"
@@ -31384,7 +31468,7 @@
           "performance_percentile": 0.625,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.5556,
+          "price_percentile": 0.5593,
           "technical_positions": [
             "可用均线上方",
             "邻近：历史确认的可能顶部"
@@ -31437,7 +31521,7 @@
           "performance_percentile": 0.3542,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.2821,
+          "price_percentile": 0.2797,
           "technical_positions": [
             "可用均线上方"
           ],
@@ -31467,7 +31551,7 @@
           "performance_percentile": 0.2708,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.5812,
+          "price_percentile": 0.5847,
           "technical_positions": [
             "可用均线上方"
           ],
@@ -31497,7 +31581,7 @@
           "performance_percentile": 0.5625,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.8291,
+          "price_percentile": 0.8305,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -31529,7 +31613,7 @@
           "performance_percentile": 0.3958,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7692,
+          "price_percentile": 0.7712,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -31561,7 +31645,7 @@
           "performance_percentile": 0.25,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7436,
+          "price_percentile": 0.7458,
           "technical_positions": [
             "可用均线上方",
             "邻近：趋势评分骤降 20.6 分"
@@ -31592,7 +31676,7 @@
           "performance_percentile": 0.4167,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9658,
+          "price_percentile": 0.9661,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -31624,7 +31708,7 @@
           "performance_percentile": 0.1042,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.8889,
+          "price_percentile": 0.8898,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -31656,7 +31740,7 @@
           "performance_percentile": 0.5208,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9145,
+          "price_percentile": 0.9153,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -31688,7 +31772,7 @@
           "performance_percentile": 0.4792,
           "performance_label": "普通表现",
           "ema_state": "below_all",
-          "price_percentile": 0.6068,
+          "price_percentile": 0.6102,
           "technical_positions": [
             "EMA50 附近",
             "可用均线下方",
@@ -31720,7 +31804,7 @@
           "performance_percentile": 0.0625,
           "performance_label": "普通表现",
           "ema_state": "below_all",
-          "price_percentile": 0.5897,
+          "price_percentile": 0.5932,
           "technical_positions": [
             "EMA50 附近",
             "可用均线下方",
@@ -31752,7 +31836,7 @@
           "performance_percentile": 0.8542,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.8718,
+          "price_percentile": 0.8729,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -31828,7 +31912,7 @@
           "performance_percentile": 0.1875,
           "performance_label": "普通表现",
           "ema_state": "below_all",
-          "price_percentile": 0.5043,
+          "price_percentile": 0.5085,
           "technical_positions": [
             "可用均线下方",
             "邻近：向下跌破 EMA50；向下跌破 EMA20"
@@ -31851,37 +31935,51 @@
         }
       ],
       "holder_psychology": {
-        "as_of": "2026-11-27",
-        "close": 133.59,
-        "trend_score": 68.2,
-        "return_5d": -0.035,
-        "return_20d": -0.0716,
-        "price_percentile": 0.2051,
-        "ema_state": "below_all",
-        "near_emas": [],
-        "regime": "低位/弱势防守",
-        "headline": "套牢、补仓与止损之间的决策压力",
-        "mindset": "持仓者更容易锚定原成本并等待回本，同时担心继续下跌；任何反弹都可能触发“减仓还是再等等”的冲突。",
+        "as_of": "2026-11-30",
+        "close": 137.92,
+        "trend_score": 74.1,
+        "return_5d": 0.0793,
+        "return_20d": 0.0238,
+        "price_percentile": 0.2966,
+        "ema_state": "mixed",
+        "near_emas": [
+          20
+        ],
+        "regime": "关键均线决策区",
+        "headline": "关键均线得失带来的方向选择焦虑",
+        "mindset": "价格靠近常用成本与趋势参考线时，持仓者通常最纠结：守住想加仓，跌破又担心是假动作或卖在最低点。",
         "pain_points": [
-          "补仓摊薄还是承认趋势转弱",
-          "当前支撑是否只是短暂反弹",
-          "反弹到哪一位置适合减轻仓位"
+          "均线附近到底是机会还是风险",
+          "等待确认会不会错过反弹",
+          "假突破与真转势怎样区分"
         ],
         "content_actions": [
-          "明确支撑、反弹压力与失效条件",
-          "拆分补仓、观望、减仓三种情景",
-          "强调仓位和最大可承受回撤"
+          "把确认条件写成可执行清单",
+          "同时标出向上、向下两套路径",
+          "解释量价和收盘确认的重要性"
         ],
         "historical_basis": [
           {
-            "date": "2026-08-05",
-            "securities_trades": 4402,
-            "site_share": 0.0041,
-            "position": "可用均线下方；文章区间价格低位"
+            "date": "2026-06-12",
+            "securities_trades": 18881,
+            "site_share": 0.018,
+            "position": "文章区间价格高位；邻近：单日上涨 19.6%"
+          },
+          {
+            "date": "2026-06-16",
+            "securities_trades": 9970,
+            "site_share": 0.0094,
+            "position": "文章区间价格高位；邻近：单日上涨 19.6%"
+          },
+          {
+            "date": "2026-06-15",
+            "securities_trades": 8764,
+            "site_share": 0.0083,
+            "position": "文章区间价格高位；邻近：单日上涨 19.6%"
           }
         ],
-        "matching_high_bubble_days": 1,
-        "confidence": "中低",
+        "matching_high_bubble_days": 0,
+        "confidence": "偏低",
         "disclaimer": "这是由历史内容交转高峰与当前技术位置推导的群体心理假设，不是用户调研、个体持仓成本或投资建议。"
       },
       "activity": {
@@ -33304,6 +33402,17 @@
             "relative": false,
             "absolute": false,
             "events": []
+          },
+          {
+            "date": "2026-11-30",
+            "amount": 12811694176.21,
+            "baseline": 13847452126.0,
+            "ratio": 0.9252,
+            "change": 0.032413,
+            "abnormal": false,
+            "relative": false,
+            "absolute": false,
+            "events": []
           }
         ],
         "alerts": [
@@ -33728,14 +33837,14 @@
           "samples": 7,
           "median": 1.2925,
           "shock_rate": 0.42857142857142855,
-          "baseline_rate": 0.20618556701030927
+          "baseline_rate": 0.20408163265306123
         },
         "study": [
           {
             "label": "全部交易日",
-            "samples": 97,
-            "median": 0.9951,
-            "abnormal_rate": 0.20618556701030927
+            "samples": 98,
+            "median": 0.9908,
+            "abnormal_rate": 0.20408163265306123
           },
           {
             "label": "公司财报反应日",
@@ -33745,9 +33854,9 @@
           },
           {
             "label": "单日上涨 ≥ 2%",
-            "samples": 27,
-            "median": 1.1076,
-            "abnormal_rate": 0.4074074074074074
+            "samples": 28,
+            "median": 1.0801,
+            "abnormal_rate": 0.39285714285714285
           },
           {
             "label": "单日下跌 ≥ 2%",
@@ -33816,7 +33925,7 @@
       "timeline_start": "2024-01-01",
       "latest_article": "2026-10-22",
       "price_start": "2024-01-02",
-      "price_end": "2026-11-27",
+      "price_end": "2026-11-30",
       "pre_ipo": false,
       "pre_ipo_through": null,
       "series": [
@@ -42579,6 +42688,18 @@
           "ema200": 378.813,
           "trend_score": 83.3,
           "trend_score_limited": false
+        },
+        {
+          "date": "2026-11-30",
+          "open": 415.02,
+          "high": 417.0,
+          "low": 404.11,
+          "close": 413.73,
+          "ema20": 384.654,
+          "ema50": 378.864,
+          "ema200": 379.161,
+          "trend_score": 82.7,
+          "trend_score_limited": false
         }
       ],
       "articles": [
@@ -44868,7 +44989,7 @@
           "performance_percentile": 0.7917,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7068,
+          "price_percentile": 0.7059,
           "technical_positions": [
             "EMA50/EMA200 附近",
             "可用均线上方",
@@ -44900,7 +45021,7 @@
           "performance_percentile": 0.625,
           "performance_label": "中上表现",
           "ema_state": "mixed",
-          "price_percentile": 0.689,
+          "price_percentile": 0.6881,
           "technical_positions": [
             "EMA50/EMA200 附近",
             "邻近：向上突破 EMA200；突破近20日压力位"
@@ -44931,7 +45052,7 @@
           "performance_percentile": 0.5833,
           "performance_label": "中上表现",
           "ema_state": "mixed",
-          "price_percentile": 0.6849,
+          "price_percentile": 0.684,
           "technical_positions": [
             "EMA50/EMA200 附近",
             "邻近：向下跌破 EMA50；向下跌破 EMA200"
@@ -44962,7 +45083,7 @@
           "performance_percentile": 1.0,
           "performance_label": "高表现",
           "ema_state": "below_all",
-          "price_percentile": 0.6233,
+          "price_percentile": 0.6224,
           "technical_positions": [
             "EMA20 附近",
             "可用均线下方",
@@ -45016,7 +45137,7 @@
           "performance_percentile": 0.6667,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9068,
+          "price_percentile": 0.907,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -45048,7 +45169,7 @@
           "performance_percentile": 0.2917,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.8548,
+          "price_percentile": 0.855,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方",
@@ -45081,7 +45202,7 @@
           "performance_percentile": 0.3333,
           "performance_label": "普通表现",
           "ema_state": "below_all",
-          "price_percentile": 0.6699,
+          "price_percentile": 0.6689,
           "technical_positions": [
             "可用均线下方",
             "邻近：向上突破 EMA200"
@@ -45112,7 +45233,7 @@
           "performance_percentile": 0.4167,
           "performance_label": "普通表现",
           "ema_state": "below_all",
-          "price_percentile": 0.7192,
+          "price_percentile": 0.7182,
           "technical_positions": [
             "EMA20/EMA200 附近",
             "可用均线下方",
@@ -45144,7 +45265,7 @@
           "performance_percentile": 0.2083,
           "performance_label": "普通表现",
           "ema_state": "below_all",
-          "price_percentile": 0.7014,
+          "price_percentile": 0.7004,
           "technical_positions": [
             "EMA200 附近",
             "可用均线下方",
@@ -45176,7 +45297,7 @@
           "performance_percentile": 0.0417,
           "performance_label": "普通表现",
           "ema_state": "below_all",
-          "price_percentile": 0.6521,
+          "price_percentile": 0.6512,
           "technical_positions": [
             "可用均线下方",
             "邻近：趋势评分骤降 37.0 分；单日下跌 14.5%；跌破近20日支撑位"
@@ -45207,7 +45328,7 @@
           "performance_percentile": 0.7083,
           "performance_label": "中上表现",
           "ema_state": "below_all",
-          "price_percentile": 0.6247,
+          "price_percentile": 0.6238,
           "technical_positions": [
             "可用均线下方",
             "邻近：趋势评分骤降 37.0 分；单日下跌 14.5%；跌破近20日支撑位"
@@ -45238,7 +45359,7 @@
           "performance_percentile": 0.9583,
           "performance_label": "高表现",
           "ema_state": "below_all",
-          "price_percentile": 0.4151,
+          "price_percentile": 0.4145,
           "technical_positions": [
             "可用均线下方",
             "邻近：趋势评分骤降 37.0 分；单日下跌 14.5%；跌破近20日支撑位"
@@ -45302,7 +45423,7 @@
           "performance_percentile": 0.9167,
           "performance_label": "高表现",
           "ema_state": "below_all",
-          "price_percentile": 0.3973,
+          "price_percentile": 0.3967,
           "technical_positions": [
             "可用均线下方",
             "邻近：趋势评分骤降 37.0 分；单日下跌 14.5%；跌破近20日支撑位"
@@ -45344,7 +45465,7 @@
           "performance_percentile": 0.1667,
           "performance_label": "普通表现",
           "ema_state": "below_all",
-          "price_percentile": 0.389,
+          "price_percentile": 0.3885,
           "technical_positions": [
             "可用均线下方",
             "邻近：历史确认的可能底部"
@@ -45375,7 +45496,7 @@
           "performance_percentile": 0.4583,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.5137,
+          "price_percentile": 0.513,
           "technical_positions": [
             "EMA20 附近",
             "邻近：趋势评分跃升 25.5 分；突破近20日压力位"
@@ -45406,7 +45527,7 @@
           "performance_percentile": 0.75,
           "performance_label": "高表现",
           "ema_state": "mixed",
-          "price_percentile": 0.537,
+          "price_percentile": 0.5363,
           "technical_positions": [
             "EMA20 附近",
             "邻近：向下跌破 EMA50"
@@ -45437,7 +45558,7 @@
           "performance_percentile": 0.25,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.5342,
+          "price_percentile": 0.5335,
           "technical_positions": [
             "EMA20 附近",
             "邻近：趋势评分跃升 20.0 分；向上突破 EMA50；回踩 EMA20 后收回"
@@ -45468,7 +45589,7 @@
           "performance_percentile": 0.5,
           "performance_label": "中上表现",
           "ema_state": "mixed",
-          "price_percentile": 0.5699,
+          "price_percentile": 0.5691,
           "technical_positions": [
             "EMA50 附近",
             "邻近：趋势评分跃升 20.0 分；向上突破 EMA50；回踩 EMA20 后收回"
@@ -45499,7 +45620,7 @@
           "performance_percentile": 0.8333,
           "performance_label": "高表现",
           "ema_state": "mixed",
-          "price_percentile": 0.5562,
+          "price_percentile": 0.5554,
           "technical_positions": [
             "EMA20/EMA50 附近"
           ],
@@ -45540,7 +45661,7 @@
           "performance_percentile": 0.125,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.6438,
+          "price_percentile": 0.643,
           "technical_positions": [
             "EMA200 附近",
             "可用均线上方",
@@ -45572,7 +45693,7 @@
           "performance_percentile": 0.375,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.6329,
+          "price_percentile": 0.632,
           "technical_positions": [
             "EMA20/EMA200 附近",
             "邻近：向下跌破 EMA200"
@@ -45603,7 +45724,7 @@
           "performance_percentile": 0.0833,
           "performance_label": "普通表现",
           "ema_state": "below_all",
-          "price_percentile": 0.5616,
+          "price_percentile": 0.5609,
           "technical_positions": [
             "可用均线下方",
             "邻近：向下跌破 EMA200"
@@ -45634,7 +45755,7 @@
           "performance_percentile": 0.5417,
           "performance_label": "中上表现",
           "ema_state": "mixed",
-          "price_percentile": 0.6068,
+          "price_percentile": 0.606,
           "technical_positions": [
             "EMA20/EMA50 附近",
             "邻近：趋势评分跃升 29.1 分"
@@ -45676,7 +45797,7 @@
           "performance_percentile": 0.875,
           "performance_label": "高表现",
           "ema_state": "mixed",
-          "price_percentile": 0.6288,
+          "price_percentile": 0.6279,
           "technical_positions": [
             "EMA20/EMA200 附近",
             "邻近：趋势评分跃升 29.1 分"
@@ -45721,12 +45842,12 @@
         }
       ],
       "holder_psychology": {
-        "as_of": "2026-11-27",
-        "close": 400.0,
-        "trend_score": 83.3,
-        "return_5d": 0.0683,
-        "return_20d": -0.0082,
-        "price_percentile": 0.7534,
+        "as_of": "2026-11-30",
+        "close": 413.73,
+        "trend_score": 82.7,
+        "return_5d": 0.1964,
+        "return_20d": 0.0348,
+        "price_percentile": 0.8181,
         "ema_state": "above_all",
         "near_emas": [],
         "regime": "高位强趋势",
@@ -54146,6 +54267,17 @@
             "relative": false,
             "absolute": false,
             "events": []
+          },
+          {
+            "date": "2026-11-30",
+            "amount": 19154671054.0,
+            "baseline": 12099464207.0,
+            "ratio": 1.5831,
+            "change": 0.034325,
+            "abnormal": true,
+            "relative": true,
+            "absolute": false,
+            "events": []
           }
         ],
         "alerts": [
@@ -54158,6 +54290,18 @@
             ],
             "categories": [],
             "previous_shock": true,
+            "sources": []
+          },
+          {
+            "id": "TSLA:2026-11-30:收盘确认",
+            "date": "2026-11-30",
+            "phase": "收盘确认",
+            "reasons": [
+              "成交额达到此前 20 日中位数的 1.58×",
+              "单日急涨"
+            ],
+            "categories": [],
+            "previous_shock": false,
             "sources": []
           },
           {
@@ -56428,17 +56572,17 @@
         ],
         "watch": true,
         "evidence": {
-          "samples": 82,
-          "median": 1.133,
-          "shock_rate": 0.1951219512195122,
-          "baseline_rate": 0.10273972602739725
+          "samples": 83,
+          "median": 1.1345,
+          "shock_rate": 0.20481927710843373,
+          "baseline_rate": 0.1039671682626539
         },
         "study": [
           {
             "label": "全部交易日",
-            "samples": 730,
-            "median": 0.9651,
-            "abnormal_rate": 0.10273972602739725
+            "samples": 731,
+            "median": 0.9656,
+            "abnormal_rate": 0.1039671682626539
           },
           {
             "label": "公司财报反应日",
@@ -56448,9 +56592,9 @@
           },
           {
             "label": "单日上涨 ≥ 2%",
-            "samples": 194,
-            "median": 1.1658,
-            "abnormal_rate": 0.2268041237113402
+            "samples": 195,
+            "median": 1.1668,
+            "abnormal_rate": 0.23076923076923078
           },
           {
             "label": "单日下跌 ≥ 2%",
@@ -56460,9 +56604,9 @@
           },
           {
             "label": "前一日大幅波动",
-            "samples": 82,
-            "median": 1.133,
-            "abnormal_rate": 0.1951219512195122
+            "samples": 83,
+            "median": 1.1345,
+            "abnormal_rate": 0.20481927710843373
           },
           {
             "label": "收盘突破前 60 日最高价",
@@ -56519,7 +56663,7 @@
       "timeline_start": "2024-01-01",
       "latest_article": "2026-10-15",
       "price_start": "2024-01-02",
-      "price_end": "2026-11-27",
+      "price_end": "2026-11-30",
       "pre_ipo": false,
       "pre_ipo_through": null,
       "series": [
@@ -65282,6 +65426,18 @@
           "ema200": 310.778,
           "trend_score": 98.5,
           "trend_score_limited": false
+        },
+        {
+          "date": "2026-11-30",
+          "open": 359.045,
+          "high": 359.44,
+          "low": 352.11,
+          "close": 354.0,
+          "ema20": 350.268,
+          "ema50": 343.017,
+          "ema200": 311.208,
+          "trend_score": 92.6,
+          "trend_score_limited": false
         }
       ],
       "articles": [
@@ -66936,7 +67092,7 @@
           "performance_percentile": 0.2727,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7055,
+          "price_percentile": 0.7045,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方"
@@ -66978,7 +67134,7 @@
           "performance_percentile": 0.6364,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7137,
+          "price_percentile": 0.7127,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方"
@@ -67009,7 +67165,7 @@
           "performance_percentile": 0.1818,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7356,
+          "price_percentile": 0.7346,
           "technical_positions": [
             "可用均线上方",
             "邻近：突破近20日压力位"
@@ -67040,7 +67196,7 @@
           "performance_percentile": 0.3182,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7329,
+          "price_percentile": 0.7319,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方",
@@ -67072,7 +67228,7 @@
           "performance_percentile": 0.4091,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7986,
+          "price_percentile": 0.7975,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -67115,7 +67271,7 @@
           "performance_percentile": 0.0909,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.8466,
+          "price_percentile": 0.8454,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -67147,7 +67303,7 @@
           "performance_percentile": 0.4545,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.8781,
+          "price_percentile": 0.8769,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位"
@@ -67178,7 +67334,7 @@
           "performance_percentile": 0.5455,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.8753,
+          "price_percentile": 0.8741,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位"
@@ -67209,7 +67365,7 @@
           "performance_percentile": 0.1364,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.8548,
+          "price_percentile": 0.8536,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方",
@@ -67252,7 +67408,7 @@
           "performance_percentile": 0.7727,
           "performance_label": "高表现",
           "ema_state": "mixed",
-          "price_percentile": 0.8137,
+          "price_percentile": 0.8126,
           "technical_positions": [
             "EMA50 附近",
             "文章区间价格高位",
@@ -67284,7 +67440,7 @@
           "performance_percentile": 0.2273,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.8301,
+          "price_percentile": 0.829,
           "technical_positions": [
             "EMA20 附近",
             "文章区间价格高位",
@@ -67316,7 +67472,7 @@
           "performance_percentile": 0.9545,
           "performance_label": "高表现",
           "ema_state": "mixed",
-          "price_percentile": 0.8055,
+          "price_percentile": 0.8044,
           "technical_positions": [
             "文章区间价格高位",
             "邻近：趋势评分骤降 23.8 分；单日下跌 6.1%；向下跌破 EMA50"
@@ -67369,7 +67525,7 @@
           "performance_percentile": 0.7273,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.8945,
+          "price_percentile": 0.8933,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -67423,7 +67579,7 @@
           "performance_percentile": 0.3636,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9123,
+          "price_percentile": 0.9111,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -67455,7 +67611,7 @@
           "performance_percentile": 0.0455,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9096,
+          "price_percentile": 0.9083,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位"
@@ -67486,7 +67642,7 @@
           "performance_percentile": 0.8636,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9548,
+          "price_percentile": 0.9535,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -67540,7 +67696,7 @@
           "performance_percentile": 1.0,
           "performance_label": "高表现",
           "ema_state": "mixed",
-          "price_percentile": 0.8616,
+          "price_percentile": 0.8605,
           "technical_positions": [
             "EMA50 附近",
             "文章区间价格高位",
@@ -67605,7 +67761,7 @@
           "performance_percentile": 0.5,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9055,
+          "price_percentile": 0.9042,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -67648,7 +67804,7 @@
           "performance_percentile": 0.9091,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.911,
+          "price_percentile": 0.9097,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位"
@@ -67701,7 +67857,7 @@
           "performance_percentile": 0.6818,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9562,
+          "price_percentile": 0.9549,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位"
@@ -67732,7 +67888,7 @@
           "performance_percentile": 0.5909,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9671,
+          "price_percentile": 0.9658,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -67764,7 +67920,7 @@
           "performance_percentile": 0.8182,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9616,
+          "price_percentile": 0.9603,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方",
@@ -67800,14 +67956,16 @@
         }
       ],
       "holder_psychology": {
-        "as_of": "2026-11-27",
-        "close": 358.54,
-        "trend_score": 98.5,
-        "return_5d": 0.0267,
-        "return_20d": 0.0284,
-        "price_percentile": 1.0,
+        "as_of": "2026-11-30",
+        "close": 354.0,
+        "trend_score": 92.6,
+        "return_5d": 0.0334,
+        "return_20d": 0.028,
+        "price_percentile": 0.9918,
         "ema_state": "above_all",
-        "near_emas": [],
+        "near_emas": [
+          20
+        ],
         "regime": "高位强趋势",
         "headline": "高位盈利保护与继续持有之间的拉扯",
         "mindset": "已有持仓者更可能一边享受趋势，一边担心利润回吐；未充分上车的用户则容易出现踏空和追高焦虑。",
@@ -76161,6 +76319,17 @@
             "relative": false,
             "absolute": false,
             "events": []
+          },
+          {
+            "date": "2026-11-30",
+            "amount": 22063364702.7,
+            "baseline": 16200869506.5,
+            "ratio": 1.3619,
+            "change": -0.012662,
+            "abnormal": false,
+            "relative": false,
+            "absolute": false,
+            "events": []
           }
         ],
         "alerts": [
@@ -78735,14 +78904,14 @@
           "samples": 88,
           "median": 1.1596,
           "shock_rate": 0.25,
-          "baseline_rate": 0.12876712328767123
+          "baseline_rate": 0.12859097127222982
         },
         "study": [
           {
             "label": "全部交易日",
-            "samples": 730,
-            "median": 1.0046,
-            "abnormal_rate": 0.12876712328767123
+            "samples": 731,
+            "median": 1.0048,
+            "abnormal_rate": 0.12859097127222982
           },
           {
             "label": "公司财报反应日",
@@ -78823,7 +78992,7 @@
       "timeline_start": "2024-01-01",
       "latest_article": "2026-10-21",
       "price_start": "2024-01-02",
-      "price_end": "2026-11-27",
+      "price_end": "2026-11-30",
       "pre_ipo": false,
       "pre_ipo_through": null,
       "series": [
@@ -87586,6 +87755,18 @@
           "ema200": 471.107,
           "trend_score": 65.2,
           "trend_score_limited": false
+        },
+        {
+          "date": "2026-11-30",
+          "open": 494.0,
+          "high": 495.9,
+          "low": 485.79,
+          "close": 487.2,
+          "ema20": 506.897,
+          "ema50": 508.812,
+          "ema200": 471.267,
+          "trend_score": 51.9,
+          "trend_score_limited": false
         }
       ],
       "articles": [
@@ -89014,6 +89195,48 @@
           "close": 505.264,
           "trend_score": 83.0,
           "trend_score_limited": false
+        },
+        {
+          "date": "2026-11-30",
+          "kind": "score_shift",
+          "kind_label": "趋势分骤变",
+          "direction": -1,
+          "title": "趋势评分骤降 27.7 分",
+          "reasons": [
+            "5个交易日趋势评分 -27.7 分",
+            "趋势主体 -22.8",
+            "ER相对强势 -5.0"
+          ],
+          "severity": 3,
+          "related_kinds": [
+            "score_shift"
+          ],
+          "article_window": {
+            "articles": 0,
+            "securities_trades": 0,
+            "site_share": 0,
+            "segments": {
+              "before": {
+                "articles": 0,
+                "securities_trades": 0,
+                "site_share": 0
+              },
+              "during": {
+                "articles": 0,
+                "securities_trades": 0,
+                "site_share": 0
+              },
+              "after": {
+                "articles": 0,
+                "securities_trades": 0,
+                "site_share": 0
+              }
+            },
+            "article_rows": []
+          },
+          "close": 487.2,
+          "trend_score": 51.9,
+          "trend_score_limited": false
         }
       ],
       "earnings_events": [
@@ -89213,7 +89436,7 @@
           "performance_percentile": 0.6087,
           "performance_label": "中上表现",
           "ema_state": "below_all",
-          "price_percentile": 0.2753,
+          "price_percentile": 0.275,
           "technical_positions": [
             "EMA20 附近",
             "可用均线下方"
@@ -89244,7 +89467,7 @@
           "performance_percentile": 0.6957,
           "performance_label": "中上表现",
           "ema_state": "below_all",
-          "price_percentile": 0.0329,
+          "price_percentile": 0.0328,
           "technical_positions": [
             "EMA20 附近",
             "可用均线下方",
@@ -89276,7 +89499,7 @@
           "performance_percentile": 0.8696,
           "performance_label": "高表现",
           "ema_state": "mixed",
-          "price_percentile": 0.3479,
+          "price_percentile": 0.3475,
           "technical_positions": [
             "均线结构与文章区间位置中性",
             "邻近：趋势评分跃升 20.4 分"
@@ -89307,7 +89530,7 @@
           "performance_percentile": 0.4783,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.437,
+          "price_percentile": 0.4364,
           "technical_positions": [
             "均线结构与文章区间位置中性",
             "邻近：趋势评分跃升 20.4 分"
@@ -89338,7 +89561,7 @@
           "performance_percentile": 0.087,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.5123,
+          "price_percentile": 0.5116,
           "technical_positions": [
             "均线结构与文章区间位置中性"
           ],
@@ -89368,7 +89591,7 @@
           "performance_percentile": 0.5652,
           "performance_label": "中上表现",
           "ema_state": "mixed",
-          "price_percentile": 0.5671,
+          "price_percentile": 0.5663,
           "technical_positions": [
             "EMA200 附近"
           ],
@@ -89398,7 +89621,7 @@
           "performance_percentile": 0.3913,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.5233,
+          "price_percentile": 0.5226,
           "technical_positions": [
             "均线结构与文章区间位置中性",
             "邻近：趋势评分跃升 19.1 分"
@@ -89429,7 +89652,7 @@
           "performance_percentile": 0.6522,
           "performance_label": "中上表现",
           "ema_state": "mixed",
-          "price_percentile": 0.5479,
+          "price_percentile": 0.5472,
           "technical_positions": [
             "均线结构与文章区间位置中性",
             "邻近：趋势评分跃升 19.1 分"
@@ -89460,7 +89683,7 @@
           "performance_percentile": 0.2174,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.5178,
+          "price_percentile": 0.5171,
           "technical_positions": [
             "均线结构与文章区间位置中性",
             "邻近：趋势评分跃升 19.1 分"
@@ -89491,7 +89714,7 @@
           "performance_percentile": 1.0,
           "performance_label": "高表现",
           "ema_state": "mixed",
-          "price_percentile": 0.2959,
+          "price_percentile": 0.2955,
           "technical_positions": [
             "EMA20/EMA50 附近",
             "邻近：趋势评分跃升 19.1 分"
@@ -89555,7 +89778,7 @@
           "performance_percentile": 0.8261,
           "performance_label": "高表现",
           "ema_state": "mixed",
-          "price_percentile": 0.5082,
+          "price_percentile": 0.5075,
           "technical_positions": [
             "均线结构与文章区间位置中性",
             "邻近：向上突破 EMA50；向上突破 EMA20"
@@ -89586,7 +89809,7 @@
           "performance_percentile": 0.5217,
           "performance_label": "中上表现",
           "ema_state": "mixed",
-          "price_percentile": 0.4685,
+          "price_percentile": 0.4679,
           "technical_positions": [
             "EMA20 附近"
           ],
@@ -89616,7 +89839,7 @@
           "performance_percentile": 0.7391,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.6699,
+          "price_percentile": 0.6689,
           "technical_positions": [
             "可用均线上方",
             "邻近：历史确认的可能顶部；突破近20日压力位"
@@ -89647,7 +89870,7 @@
           "performance_percentile": 0.913,
           "performance_label": "高表现",
           "ema_state": "below_all",
-          "price_percentile": 0.063,
+          "price_percentile": 0.0629,
           "technical_positions": [
             "可用均线下方",
             "文章区间价格低位",
@@ -89679,7 +89902,7 @@
           "performance_percentile": 0.3043,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.1068,
+          "price_percentile": 0.1067,
           "technical_positions": [
             "EMA20 附近",
             "文章区间价格低位"
@@ -89710,7 +89933,7 @@
           "performance_percentile": 0.2609,
           "performance_label": "普通表现",
           "ema_state": "below_all",
-          "price_percentile": 0.0712,
+          "price_percentile": 0.0711,
           "technical_positions": [
             "可用均线下方",
             "文章区间价格低位",
@@ -89742,7 +89965,7 @@
           "performance_percentile": 0.4348,
           "performance_label": "普通表现",
           "ema_state": "below_all",
-          "price_percentile": 0.0726,
+          "price_percentile": 0.0725,
           "technical_positions": [
             "EMA20 附近",
             "可用均线下方",
@@ -89775,7 +89998,7 @@
           "performance_percentile": 0.9565,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.6411,
+          "price_percentile": 0.6402,
           "technical_positions": [
             "可用均线上方",
             "邻近：单日上涨 15.5%；向上突破 EMA50；向上突破 EMA200"
@@ -89850,7 +90073,7 @@
           "performance_percentile": 0.3478,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.8178,
+          "price_percentile": 0.8181,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位"
@@ -89881,7 +90104,7 @@
           "performance_percentile": 0.1304,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.8932,
+          "price_percentile": 0.8933,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方",
@@ -89999,12 +90222,12 @@
         }
       ],
       "holder_psychology": {
-        "as_of": "2026-11-27",
-        "close": 492.85,
-        "trend_score": 65.2,
-        "return_5d": -0.0109,
-        "return_20d": -0.0685,
-        "price_percentile": 0.7877,
+        "as_of": "2026-11-30",
+        "close": 487.2,
+        "trend_score": 51.9,
+        "return_5d": 0.0055,
+        "return_20d": -0.0647,
+        "price_percentile": 0.7592,
         "ema_state": "mixed",
         "near_emas": [],
         "regime": "方向分歧期",
@@ -98382,6 +98605,24 @@
             "relative": false,
             "absolute": false,
             "events": []
+          },
+          {
+            "date": "2026-11-30",
+            "amount": 19690438963.0,
+            "baseline": 14379121297.5,
+            "ratio": 1.3694,
+            "change": -0.011464,
+            "abnormal": false,
+            "relative": false,
+            "absolute": false,
+            "events": [
+              {
+                "title": "趋势评分骤降 27.7 分",
+                "category": "技术事件",
+                "url": null,
+                "announce": null
+              }
+            ]
           }
         ],
         "alerts": [
@@ -100844,14 +101085,14 @@
           "samples": 87,
           "median": 1.1636,
           "shock_rate": 0.2413793103448276,
-          "baseline_rate": 0.11506849315068493
+          "baseline_rate": 0.11491108071135431
         },
         "study": [
           {
             "label": "全部交易日",
-            "samples": 730,
-            "median": 1.0053,
-            "abnormal_rate": 0.11506849315068493
+            "samples": 731,
+            "median": 1.0056,
+            "abnormal_rate": 0.11491108071135431
           },
           {
             "label": "公司财报反应日",
@@ -100933,7 +101174,7 @@
       "timeline_start": "2025-09-30",
       "latest_article": "2026-10-23",
       "price_start": "2025-09-30",
-      "price_end": "2026-11-27",
+      "price_end": "2026-11-30",
       "pre_ipo": false,
       "pre_ipo_through": null,
       "series": [
@@ -104451,6 +104692,18 @@
           "ema50": 68.681,
           "ema200": 66.934,
           "trend_score": 67.7,
+          "trend_score_limited": false
+        },
+        {
+          "date": "2026-11-30",
+          "open": 67.17,
+          "high": 67.88,
+          "low": 66.825,
+          "close": 67.56,
+          "ema20": 67.237,
+          "ema50": 68.637,
+          "ema200": 66.94,
+          "trend_score": 68.1,
           "trend_score_limited": false
         }
       ],
@@ -109302,16 +109555,18 @@
           "kind": "score_shift",
           "kind_label": "趋势分骤变",
           "direction": -1,
-          "title": "趋势评分骤降 22.6 分；跌破近20日支撑位",
+          "title": "趋势评分骤降 22.6 分；历史确认的可能底部；跌破近20日支撑位",
           "reasons": [
             "5个交易日趋势评分 -22.6 分",
             "入场质量 -35.0",
             "趋势主体 -22.6",
+            "9日局部低点；RSI 26；随后5个交易日最多反弹 9.6%",
             "收盘低于此前20日最低价 1% 以上"
           ],
           "severity": 3,
           "related_kinds": [
             "score_shift",
+            "pivot",
             "breakdown"
           ],
           "article_window": {
@@ -109440,7 +109695,7 @@
           "performance_percentile": 0.8346,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.2594,
+          "price_percentile": 0.2585,
           "technical_positions": [
             "可用均线上方"
           ],
@@ -109470,7 +109725,7 @@
           "performance_percentile": 0.4291,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.2969,
+          "price_percentile": 0.2959,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方"
@@ -109501,7 +109756,7 @@
           "performance_percentile": 0.9606,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.2184,
+          "price_percentile": 0.2177,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方",
@@ -109545,7 +109800,7 @@
           "performance_percentile": 0.5354,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.3003,
+          "price_percentile": 0.2993,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方",
@@ -109577,7 +109832,7 @@
           "performance_percentile": 0.6614,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.2799,
+          "price_percentile": 0.2789,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方",
@@ -109609,7 +109864,7 @@
           "performance_percentile": 0.9213,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.3106,
+          "price_percentile": 0.3095,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方",
@@ -109652,7 +109907,7 @@
           "performance_percentile": 0.3622,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.3242,
+          "price_percentile": 0.3231,
           "technical_positions": [
             "可用均线上方",
             "邻近：突破近20日压力位"
@@ -109683,7 +109938,7 @@
           "performance_percentile": 0.9921,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.5597,
+          "price_percentile": 0.5578,
           "technical_positions": [
             "可用均线上方",
             "邻近：突破近20日压力位"
@@ -109736,7 +109991,7 @@
           "performance_percentile": 0.2756,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.6758,
+          "price_percentile": 0.6735,
           "technical_positions": [
             "可用均线上方",
             "邻近：突破近20日压力位"
@@ -109767,7 +110022,7 @@
           "performance_percentile": 0.8425,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7065,
+          "price_percentile": 0.7075,
           "technical_positions": [
             "可用均线上方",
             "邻近：突破近20日压力位"
@@ -109798,7 +110053,7 @@
           "performance_percentile": 0.9528,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.4642,
+          "price_percentile": 0.4626,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方",
@@ -109852,7 +110107,7 @@
           "performance_percentile": 0.2953,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.6416,
+          "price_percentile": 0.6395,
           "technical_positions": [
             "可用均线上方"
           ],
@@ -109893,7 +110148,7 @@
           "performance_percentile": 0.8189,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.4812,
+          "price_percentile": 0.4796,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方",
@@ -109925,7 +110180,7 @@
           "performance_percentile": 0.685,
           "performance_label": "中上表现",
           "ema_state": "mixed",
-          "price_percentile": 0.2491,
+          "price_percentile": 0.2483,
           "technical_positions": [
             "EMA50 附近",
             "文章区间价格低位",
@@ -109968,7 +110223,7 @@
           "performance_percentile": 0.1654,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.2628,
+          "price_percentile": 0.2619,
           "technical_positions": [
             "EMA20/EMA50 附近"
           ],
@@ -109998,7 +110253,7 @@
           "performance_percentile": 0.5512,
           "performance_label": "中上表现",
           "ema_state": "mixed",
-          "price_percentile": 0.2457,
+          "price_percentile": 0.2449,
           "technical_positions": [
             "EMA20/EMA50 附近",
             "文章区间价格低位",
@@ -110041,7 +110296,7 @@
           "performance_percentile": 0.622,
           "performance_label": "中上表现",
           "ema_state": "mixed",
-          "price_percentile": 0.1638,
+          "price_percentile": 0.1633,
           "technical_positions": [
             "EMA50 附近",
             "文章区间价格低位",
@@ -110073,7 +110328,7 @@
           "performance_percentile": 0.3858,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.1911,
+          "price_percentile": 0.1905,
           "technical_positions": [
             "EMA50 附近",
             "文章区间价格低位",
@@ -110105,7 +110360,7 @@
           "performance_percentile": 0.9449,
           "performance_label": "高表现",
           "ema_state": "mixed",
-          "price_percentile": 0.1331,
+          "price_percentile": 0.1327,
           "technical_positions": [
             "文章区间价格低位",
             "邻近：向下跌破 EMA50"
@@ -110147,7 +110402,7 @@
           "performance_percentile": 0.5906,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.3891,
+          "price_percentile": 0.3878,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方",
@@ -110179,7 +110434,7 @@
           "performance_percentile": 0.1102,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.4744,
+          "price_percentile": 0.4728,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方"
@@ -110210,7 +110465,7 @@
           "performance_percentile": 0.3386,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.5973,
+          "price_percentile": 0.5952,
           "technical_positions": [
             "可用均线上方"
           ],
@@ -110240,7 +110495,7 @@
           "performance_percentile": 0.4882,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.4949,
+          "price_percentile": 0.4932,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方"
@@ -110271,7 +110526,7 @@
           "performance_percentile": 0.5118,
           "performance_label": "中上表现",
           "ema_state": "mixed",
-          "price_percentile": 0.3038,
+          "price_percentile": 0.3027,
           "technical_positions": [
             "EMA20/EMA50 附近",
             "邻近：向下跌破 EMA20"
@@ -110302,7 +110557,7 @@
           "performance_percentile": 0.5276,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.6587,
+          "price_percentile": 0.6565,
           "technical_positions": [
             "可用均线上方"
           ],
@@ -110332,7 +110587,7 @@
           "performance_percentile": 0.0157,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.6621,
+          "price_percentile": 0.6599,
           "technical_positions": [
             "可用均线上方"
           ],
@@ -110362,7 +110617,7 @@
           "performance_percentile": 0.2283,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.6621,
+          "price_percentile": 0.6599,
           "technical_positions": [
             "可用均线上方"
           ],
@@ -110392,7 +110647,7 @@
           "performance_percentile": 0.189,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.4608,
+          "price_percentile": 0.4592,
           "technical_positions": [
             "EMA20/EMA50 附近"
           ],
@@ -110422,7 +110677,7 @@
           "performance_percentile": 0.1417,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.5119,
+          "price_percentile": 0.5102,
           "technical_positions": [
             "EMA20/EMA50 附近",
             "可用均线上方"
@@ -110453,7 +110708,7 @@
           "performance_percentile": 0.3937,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.1809,
+          "price_percentile": 0.1803,
           "technical_positions": [
             "文章区间价格低位",
             "邻近：趋势评分骤降 25.0 分；跌破近20日支撑位"
@@ -110484,7 +110739,7 @@
           "performance_percentile": 0.8268,
           "performance_label": "高表现",
           "ema_state": "mixed",
-          "price_percentile": 0.2389,
+          "price_percentile": 0.2381,
           "technical_positions": [
             "文章区间价格低位",
             "邻近：趋势评分骤降 25.0 分；跌破近20日支撑位"
@@ -110526,7 +110781,7 @@
           "performance_percentile": 0.4094,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.3379,
+          "price_percentile": 0.3367,
           "technical_positions": [
             "EMA20/EMA50 附近",
             "邻近：趋势评分骤降 25.0 分；跌破近20日支撑位"
@@ -110557,7 +110812,7 @@
           "performance_percentile": 0.2126,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.4061,
+          "price_percentile": 0.4048,
           "technical_positions": [
             "EMA20/EMA50 附近",
             "可用均线上方",
@@ -110589,7 +110844,7 @@
           "performance_percentile": 0.2598,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.4539,
+          "price_percentile": 0.4524,
           "technical_positions": [
             "EMA20/EMA50 附近",
             "可用均线上方",
@@ -110632,7 +110887,7 @@
           "performance_percentile": 0.8661,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.5324,
+          "price_percentile": 0.5306,
           "technical_positions": [
             "EMA20/EMA50 附近",
             "可用均线上方",
@@ -110686,7 +110941,7 @@
           "performance_percentile": 0.5591,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.4881,
+          "price_percentile": 0.4864,
           "technical_positions": [
             "EMA20/EMA50 附近",
             "可用均线上方"
@@ -110717,7 +110972,7 @@
           "performance_percentile": 0.1339,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.4915,
+          "price_percentile": 0.4898,
           "technical_positions": [
             "EMA20/EMA50 附近",
             "可用均线上方"
@@ -110748,7 +111003,7 @@
           "performance_percentile": 0.126,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.2765,
+          "price_percentile": 0.2755,
           "technical_positions": [
             "EMA50 附近"
           ],
@@ -110778,7 +111033,7 @@
           "performance_percentile": 0.2441,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.1775,
+          "price_percentile": 0.1769,
           "technical_positions": [
             "文章区间价格低位"
           ],
@@ -110808,7 +111063,7 @@
           "performance_percentile": 0.1969,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.1945,
+          "price_percentile": 0.1939,
           "technical_positions": [
             "文章区间价格低位",
             "邻近：趋势评分骤降 14.2 分"
@@ -110839,7 +111094,7 @@
           "performance_percentile": 0.5984,
           "performance_label": "中上表现",
           "ema_state": "mixed",
-          "price_percentile": 0.2321,
+          "price_percentile": 0.2313,
           "technical_positions": [
             "EMA20 附近",
             "文章区间价格低位",
@@ -110871,7 +111126,7 @@
           "performance_percentile": 0.6535,
           "performance_label": "中上表现",
           "ema_state": "mixed",
-          "price_percentile": 0.0819,
+          "price_percentile": 0.0816,
           "technical_positions": [
             "EMA200 附近",
             "文章区间价格低位"
@@ -110902,7 +111157,7 @@
           "performance_percentile": 0.7953,
           "performance_label": "高表现",
           "ema_state": "mixed",
-          "price_percentile": 0.215,
+          "price_percentile": 0.2143,
           "technical_positions": [
             "EMA20/EMA50 附近",
             "文章区间价格低位",
@@ -110934,7 +111189,7 @@
           "performance_percentile": 0.7638,
           "performance_label": "高表现",
           "ema_state": "mixed",
-          "price_percentile": 0.1468,
+          "price_percentile": 0.1463,
           "technical_positions": [
             "EMA20 附近",
             "文章区间价格低位",
@@ -110966,7 +111221,7 @@
           "performance_percentile": 0.5433,
           "performance_label": "中上表现",
           "ema_state": "mixed",
-          "price_percentile": 0.1433,
+          "price_percentile": 0.1429,
           "technical_positions": [
             "EMA20 附近",
             "文章区间价格低位"
@@ -110997,7 +111252,7 @@
           "performance_percentile": 0.2835,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.0683,
+          "price_percentile": 0.068,
           "technical_positions": [
             "EMA200 附近",
             "文章区间价格低位"
@@ -111028,7 +111283,7 @@
           "performance_percentile": 0.7323,
           "performance_label": "中上表现",
           "ema_state": "mixed",
-          "price_percentile": 0.0614,
+          "price_percentile": 0.0612,
           "technical_positions": [
             "EMA20/EMA200 附近",
             "文章区间价格低位",
@@ -111060,7 +111315,7 @@
           "performance_percentile": 0.7559,
           "performance_label": "高表现",
           "ema_state": "mixed",
-          "price_percentile": 0.0751,
+          "price_percentile": 0.0748,
           "technical_positions": [
             "EMA20/EMA200 附近",
             "文章区间价格低位"
@@ -111102,7 +111357,7 @@
           "performance_percentile": 0.4646,
           "performance_label": "普通表现",
           "ema_state": "below_all",
-          "price_percentile": 0.0307,
+          "price_percentile": 0.0306,
           "technical_positions": [
             "可用均线下方",
             "文章区间价格低位",
@@ -111145,7 +111400,7 @@
           "performance_percentile": 0.4173,
           "performance_label": "普通表现",
           "ema_state": "below_all",
-          "price_percentile": 0.0341,
+          "price_percentile": 0.034,
           "technical_positions": [
             "EMA20 附近",
             "可用均线下方",
@@ -111177,7 +111432,7 @@
           "performance_percentile": 0.2677,
           "performance_label": "普通表现",
           "ema_state": "below_all",
-          "price_percentile": 0.0171,
+          "price_percentile": 0.017,
           "technical_positions": [
             "EMA20 附近",
             "可用均线下方",
@@ -111209,7 +111464,7 @@
           "performance_percentile": 0.0394,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.058,
+          "price_percentile": 0.0578,
           "technical_positions": [
             "EMA50/EMA200 附近",
             "文章区间价格低位",
@@ -111241,7 +111496,7 @@
           "performance_percentile": 0.4961,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.2355,
+          "price_percentile": 0.2347,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格低位"
@@ -111272,7 +111527,7 @@
           "performance_percentile": 0.3071,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.3823,
+          "price_percentile": 0.381,
           "technical_positions": [
             "可用均线上方"
           ],
@@ -111302,7 +111557,7 @@
           "performance_percentile": 0.2047,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.5461,
+          "price_percentile": 0.5442,
           "technical_positions": [
             "可用均线上方",
             "邻近：趋势评分跃升 20.3 分"
@@ -111333,7 +111588,7 @@
           "performance_percentile": 0.3307,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.3857,
+          "price_percentile": 0.3844,
           "technical_positions": [
             "可用均线上方",
             "邻近：趋势评分跃升 20.3 分"
@@ -111364,7 +111619,7 @@
           "performance_percentile": 0.1811,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.5836,
+          "price_percentile": 0.5816,
           "technical_positions": [
             "可用均线上方"
           ],
@@ -111405,7 +111660,7 @@
           "performance_percentile": 0.5197,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.6519,
+          "price_percentile": 0.6497,
           "technical_positions": [
             "可用均线上方"
           ],
@@ -111446,7 +111701,7 @@
           "performance_percentile": 0.7165,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.6143,
+          "price_percentile": 0.6122,
           "technical_positions": [
             "可用均线上方"
           ],
@@ -111476,7 +111731,7 @@
           "performance_percentile": 0.8976,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.5051,
+          "price_percentile": 0.5034,
           "technical_positions": [
             "可用均线上方"
           ],
@@ -111539,7 +111794,7 @@
           "performance_percentile": 0.1496,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.6177,
+          "price_percentile": 0.6156,
           "technical_positions": [
             "可用均线上方"
           ],
@@ -111569,7 +111824,7 @@
           "performance_percentile": 0.7244,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7816,
+          "price_percentile": 0.7823,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -111601,7 +111856,7 @@
           "performance_percentile": 0.7087,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.8976,
+          "price_percentile": 0.898,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位"
@@ -111632,7 +111887,7 @@
           "performance_percentile": 0.9843,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9147,
+          "price_percentile": 0.915,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位"
@@ -111674,7 +111929,7 @@
           "performance_percentile": 0.5748,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.8635,
+          "price_percentile": 0.8639,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位"
@@ -111716,7 +111971,7 @@
           "performance_percentile": 0.6929,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7474,
+          "price_percentile": 0.7483,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方"
@@ -111758,7 +112013,7 @@
           "performance_percentile": 0.9134,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.8396,
+          "price_percentile": 0.8401,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位"
@@ -111789,7 +112044,7 @@
           "performance_percentile": 0.937,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.843,
+          "price_percentile": 0.8435,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方",
@@ -111843,7 +112098,7 @@
           "performance_percentile": 0.9055,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.8669,
+          "price_percentile": 0.8673,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方",
@@ -111876,7 +112131,7 @@
           "performance_percentile": 0.9291,
           "performance_label": "高表现",
           "ema_state": "mixed",
-          "price_percentile": 0.7304,
+          "price_percentile": 0.7313,
           "technical_positions": [
             "EMA20 附近",
             "邻近：向下跌破 EMA20"
@@ -111907,7 +112162,7 @@
           "performance_percentile": 0.315,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.8089,
+          "price_percentile": 0.8095,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方",
@@ -111940,7 +112195,7 @@
           "performance_percentile": 0.6457,
           "performance_label": "中上表现",
           "ema_state": "mixed",
-          "price_percentile": 0.413,
+          "price_percentile": 0.4116,
           "technical_positions": [
             "EMA50 附近",
             "邻近：趋势评分骤降 24.7 分"
@@ -111971,7 +112226,7 @@
           "performance_percentile": 0.2362,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.3959,
+          "price_percentile": 0.3946,
           "technical_positions": [
             "EMA50 附近"
           ],
@@ -112001,7 +112256,7 @@
           "performance_percentile": 0.8583,
           "performance_label": "高表现",
           "ema_state": "mixed",
-          "price_percentile": 0.198,
+          "price_percentile": 0.1973,
           "technical_positions": [
             "EMA200 附近",
             "文章区间价格低位",
@@ -112033,7 +112288,7 @@
           "performance_percentile": 0.9764,
           "performance_label": "高表现",
           "ema_state": "below_all",
-          "price_percentile": 0.1706,
+          "price_percentile": 0.1701,
           "technical_positions": [
             "EMA200 附近",
             "可用均线下方",
@@ -112066,7 +112321,7 @@
           "performance_percentile": 0.748,
           "performance_label": "中上表现",
           "ema_state": "below_all",
-          "price_percentile": 0.1024,
+          "price_percentile": 0.102,
           "technical_positions": [
             "可用均线下方",
             "文章区间价格低位",
@@ -112098,7 +112353,7 @@
           "performance_percentile": 0.8898,
           "performance_label": "高表现",
           "ema_state": "mixed",
-          "price_percentile": 0.2287,
+          "price_percentile": 0.2279,
           "technical_positions": [
             "EMA200 附近",
             "文章区间价格低位"
@@ -112129,7 +112384,7 @@
           "performance_percentile": 0.2953,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.6041,
+          "price_percentile": 0.602,
           "technical_positions": [
             "EMA50 附近",
             "可用均线上方",
@@ -112161,7 +112416,7 @@
           "performance_percentile": 0.7717,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.6451,
+          "price_percentile": 0.6429,
           "technical_positions": [
             "EMA20/EMA50 附近",
             "可用均线上方",
@@ -112193,7 +112448,7 @@
           "performance_percentile": 0.1732,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7884,
+          "price_percentile": 0.7891,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -112225,7 +112480,7 @@
           "performance_percentile": 0.1024,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7099,
+          "price_percentile": 0.7109,
           "technical_positions": [
             "可用均线上方",
             "邻近：趋势评分跃升 26.3 分；突破近20日压力位"
@@ -112267,7 +112522,7 @@
           "performance_percentile": 0.2205,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.628,
+          "price_percentile": 0.6259,
           "technical_positions": [
             "EMA20/EMA50 附近",
             "可用均线上方"
@@ -112298,7 +112553,7 @@
           "performance_percentile": 0.811,
           "performance_label": "高表现",
           "ema_state": "below_all",
-          "price_percentile": 0.2082,
+          "price_percentile": 0.2075,
           "technical_positions": [
             "EMA200 附近",
             "可用均线下方",
@@ -112341,7 +112596,7 @@
           "performance_percentile": 0.0787,
           "performance_label": "普通表现",
           "ema_state": "below_all",
-          "price_percentile": 0.2014,
+          "price_percentile": 0.2007,
           "technical_positions": [
             "EMA200 附近",
             "可用均线下方",
@@ -112373,7 +112628,7 @@
           "performance_percentile": 0.3701,
           "performance_label": "普通表现",
           "ema_state": "below_all",
-          "price_percentile": 0.2218,
+          "price_percentile": 0.2211,
           "technical_positions": [
             "EMA200 附近",
             "可用均线下方",
@@ -112439,7 +112694,7 @@
           "performance_percentile": 0.4488,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.2662,
+          "price_percentile": 0.2653,
           "technical_positions": [
             "EMA20/EMA200 附近",
             "邻近：趋势评分骤降 30.4 分"
@@ -112481,7 +112736,7 @@
           "performance_percentile": 0.4016,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.4608,
+          "price_percentile": 0.4592,
           "technical_positions": [
             "EMA20/EMA50 附近",
             "可用均线上方",
@@ -112524,7 +112779,7 @@
           "performance_percentile": 0.1575,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.785,
+          "price_percentile": 0.7857,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -112556,7 +112811,7 @@
           "performance_percentile": 0.0079,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7918,
+          "price_percentile": 0.7925,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位"
@@ -112587,7 +112842,7 @@
           "performance_percentile": 0.3465,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7338,
+          "price_percentile": 0.7347,
           "technical_positions": [
             "可用均线上方"
           ],
@@ -112639,7 +112894,7 @@
           "performance_percentile": 0.063,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.744,
+          "price_percentile": 0.7449,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方"
@@ -112670,7 +112925,7 @@
           "performance_percentile": 0.4291,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.6724,
+          "price_percentile": 0.6701,
           "technical_positions": [
             "EMA20/EMA50 附近",
             "可用均线上方",
@@ -112713,7 +112968,7 @@
           "performance_percentile": 0.0945,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.6007,
+          "price_percentile": 0.5986,
           "technical_positions": [
             "EMA20/EMA50 附近",
             "邻近：趋势评分骤降 18.2 分"
@@ -112755,7 +113010,7 @@
           "performance_percentile": 0.6142,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.6928,
+          "price_percentile": 0.6939,
           "technical_positions": [
             "EMA20/EMA50 附近",
             "可用均线上方",
@@ -112798,7 +113053,7 @@
           "performance_percentile": 0.8819,
           "performance_label": "高表现",
           "ema_state": "mixed",
-          "price_percentile": 0.6212,
+          "price_percentile": 0.619,
           "technical_positions": [
             "EMA20/EMA50 附近",
             "邻近：趋势评分骤降 18.2 分"
@@ -112840,7 +113095,7 @@
           "performance_percentile": 0.6378,
           "performance_label": "中上表现",
           "ema_state": "mixed",
-          "price_percentile": 0.6655,
+          "price_percentile": 0.6633,
           "technical_positions": [
             "EMA20/EMA50 附近"
           ],
@@ -112903,7 +113158,7 @@
           "performance_percentile": 0.6693,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.6894,
+          "price_percentile": 0.6905,
           "technical_positions": [
             "EMA20/EMA50 附近",
             "可用均线上方"
@@ -112978,7 +113233,7 @@
           "performance_percentile": 0.7795,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.686,
+          "price_percentile": 0.6871,
           "technical_positions": [
             "EMA20/EMA50 附近",
             "可用均线上方"
@@ -113042,7 +113297,7 @@
           "performance_percentile": 1.0,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7577,
+          "price_percentile": 0.7585,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方",
@@ -113118,7 +113373,7 @@
           "performance_percentile": 0.378,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7986,
+          "price_percentile": 0.7993,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位"
@@ -113160,7 +113415,7 @@
           "performance_percentile": 0.6063,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7679,
+          "price_percentile": 0.7687,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方",
@@ -113204,7 +113459,7 @@
           "performance_percentile": 0.8031,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7167,
+          "price_percentile": 0.7177,
           "technical_positions": [
             "EMA20/EMA50 附近",
             "可用均线上方",
@@ -113258,7 +113513,7 @@
           "performance_percentile": 0.1181,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7713,
+          "price_percentile": 0.7721,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方",
@@ -113291,7 +113546,7 @@
           "performance_percentile": 0.7008,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.8328,
+          "price_percentile": 0.8333,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方",
@@ -113357,7 +113612,7 @@
           "performance_percentile": 0.5669,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7986,
+          "price_percentile": 0.7993,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方",
@@ -113389,7 +113644,7 @@
           "performance_percentile": 0.8504,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.8191,
+          "price_percentile": 0.8197,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方",
@@ -113443,7 +113698,7 @@
           "performance_percentile": 0.4567,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.8703,
+          "price_percentile": 0.8707,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方",
@@ -113476,7 +113731,7 @@
           "performance_percentile": 0.0236,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.8703,
+          "price_percentile": 0.8707,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方",
@@ -113509,7 +113764,7 @@
           "performance_percentile": 0.874,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9556,
+          "price_percentile": 0.9558,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -113563,7 +113818,7 @@
           "performance_percentile": 0.3543,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.942,
+          "price_percentile": 0.9422,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -113595,7 +113850,7 @@
           "performance_percentile": 0.252,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9522,
+          "price_percentile": 0.9524,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -113627,7 +113882,7 @@
           "performance_percentile": 0.4724,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9625,
+          "price_percentile": 0.9626,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位"
@@ -113658,7 +113913,7 @@
           "performance_percentile": 0.5039,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9352,
+          "price_percentile": 0.9354,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方",
@@ -113690,7 +113945,7 @@
           "performance_percentile": 0.0315,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9249,
+          "price_percentile": 0.9252,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方",
@@ -113722,7 +113977,7 @@
           "performance_percentile": 0.0866,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9386,
+          "price_percentile": 0.9388,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方",
@@ -113754,7 +114009,7 @@
           "performance_percentile": 0.4409,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.959,
+          "price_percentile": 0.9592,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位"
@@ -113785,7 +114040,7 @@
           "performance_percentile": 0.6299,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9829,
+          "price_percentile": 0.983,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位"
@@ -113816,7 +114071,7 @@
           "performance_percentile": 0.7874,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9795,
+          "price_percentile": 0.9796,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方",
@@ -113933,7 +114188,7 @@
           "performance_percentile": 0.4803,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9693,
+          "price_percentile": 0.9694,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方",
@@ -113966,7 +114221,7 @@
           "performance_percentile": 0.7402,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9659,
+          "price_percentile": 0.966,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方",
@@ -114010,7 +114265,7 @@
           "performance_percentile": 0.0472,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.9215,
+          "price_percentile": 0.9218,
           "technical_positions": [
             "EMA20/EMA50 附近",
             "文章区间价格高位",
@@ -114042,7 +114297,7 @@
           "performance_percentile": 0.5827,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9488,
+          "price_percentile": 0.949,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方",
@@ -114097,7 +114352,7 @@
           "performance_percentile": 0.6772,
           "performance_label": "中上表现",
           "ema_state": "mixed",
-          "price_percentile": 0.9454,
+          "price_percentile": 0.9456,
           "technical_positions": [
             "EMA20/EMA50 附近",
             "文章区间价格高位"
@@ -114139,7 +114394,7 @@
           "performance_percentile": 0.9685,
           "performance_label": "高表现",
           "ema_state": "mixed",
-          "price_percentile": 0.8908,
+          "price_percentile": 0.8912,
           "technical_positions": [
             "EMA50 附近",
             "文章区间价格高位"
@@ -114203,7 +114458,7 @@
           "performance_percentile": 0.0709,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.8737,
+          "price_percentile": 0.8741,
           "technical_positions": [
             "EMA50 附近",
             "文章区间价格高位"
@@ -114226,45 +114481,52 @@
         }
       ],
       "holder_psychology": {
-        "as_of": "2026-11-27",
-        "close": 66.53,
-        "trend_score": 67.7,
-        "return_5d": 0.0231,
-        "return_20d": -0.0455,
-        "price_percentile": 0.5734,
-        "ema_state": "below_all",
+        "as_of": "2026-11-30",
+        "close": 67.56,
+        "trend_score": 68.1,
+        "return_5d": 0.0957,
+        "return_20d": -0.0134,
+        "price_percentile": 0.6837,
+        "ema_state": "mixed",
         "near_emas": [
           20,
+          50,
           200
         ],
-        "regime": "低位/弱势防守",
-        "headline": "套牢、补仓与止损之间的决策压力",
-        "mindset": "持仓者更容易锚定原成本并等待回本，同时担心继续下跌；任何反弹都可能触发“减仓还是再等等”的冲突。",
+        "regime": "关键均线决策区",
+        "headline": "关键均线得失带来的方向选择焦虑",
+        "mindset": "价格靠近常用成本与趋势参考线时，持仓者通常最纠结：守住想加仓，跌破又担心是假动作或卖在最低点。",
         "pain_points": [
-          "补仓摊薄还是承认趋势转弱",
-          "当前支撑是否只是短暂反弹",
-          "反弹到哪一位置适合减轻仓位"
+          "均线附近到底是机会还是风险",
+          "等待确认会不会错过反弹",
+          "假突破与真转势怎样区分"
         ],
         "content_actions": [
-          "明确支撑、反弹压力与失效条件",
-          "拆分补仓、观望、减仓三种情景",
-          "强调仓位和最大可承受回撤"
+          "把确认条件写成可执行清单",
+          "同时标出向上、向下两套路径",
+          "解释量价和收盘确认的重要性"
         ],
         "historical_basis": [
           {
-            "date": "2026-06-24",
-            "securities_trades": 5258,
-            "site_share": 0.0048,
-            "position": "EMA200 附近；可用均线下方"
+            "date": "2026-10-22",
+            "securities_trades": 4887,
+            "site_share": 0.0044,
+            "position": "EMA50 附近；文章区间价格高位"
           },
           {
-            "date": "2026-07-23",
-            "securities_trades": 2587,
-            "site_share": 0.0024,
-            "position": "EMA200 附近；可用均线下方"
+            "date": "2025-11-20",
+            "securities_trades": 4333,
+            "site_share": 0.0039,
+            "position": "文章区间价格低位；邻近：向下跌破 EMA50"
+          },
+          {
+            "date": "2026-06-03",
+            "securities_trades": 3445,
+            "site_share": 0.0031,
+            "position": "EMA20 附近；邻近：向下跌破 EMA20"
           }
         ],
-        "matching_high_bubble_days": 2,
+        "matching_high_bubble_days": 10,
         "confidence": "中等",
         "disclaimer": "基于Mag7主题文章表现及 US.MAGS 代理走势推导的交易者心理假设；不代表代理 ETF 的真实持仓成本、成分股用户心理或用户调研，不构成投资建议。"
       },
@@ -118009,7 +118271,7 @@
             "absolute": true,
             "events": [
               {
-                "title": "趋势评分骤降 22.6 分；跌破近20日支撑位",
+                "title": "趋势评分骤降 22.6 分；历史确认的可能底部；跌破近20日支撑位",
                 "category": "技术事件",
                 "url": null,
                 "announce": null
@@ -118066,6 +118328,17 @@
             "relative": false,
             "absolute": false,
             "events": []
+          },
+          {
+            "date": "2026-11-30",
+            "amount": 330098819.0,
+            "baseline": 364568465.0,
+            "ratio": 0.9055,
+            "change": 0.015482,
+            "abnormal": false,
+            "relative": false,
+            "absolute": false,
+            "events": []
           }
         ],
         "alerts": [],
@@ -118117,7 +118390,7 @@
       "timeline_start": "2024-01-01",
       "latest_article": "2026-10-23",
       "price_start": "2024-01-02",
-      "price_end": "2026-11-27",
+      "price_end": "2026-11-30",
       "pre_ipo": false,
       "pre_ipo_through": null,
       "series": [
@@ -126880,6 +127153,18 @@
           "ema200": 155.805,
           "trend_score": 53.8,
           "trend_score_limited": false
+        },
+        {
+          "date": "2026-11-30",
+          "open": 137.15,
+          "high": 139.99,
+          "low": 136.26,
+          "close": 137.91,
+          "ema20": 142.889,
+          "ema50": 156.22,
+          "ema200": 155.627,
+          "trend_score": 62.3,
+          "trend_score_limited": false
         }
       ],
       "articles": [
@@ -132190,7 +132475,7 @@
           "performance_percentile": 0.2982,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.6315,
+          "price_percentile": 0.6306,
           "technical_positions": [
             "可用均线上方",
             "邻近：单日下跌 6.3%"
@@ -132221,7 +132506,7 @@
           "performance_percentile": 0.5263,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.6082,
+          "price_percentile": 0.6074,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方",
@@ -132253,7 +132538,7 @@
           "performance_percentile": 0.8246,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.6233,
+          "price_percentile": 0.6224,
           "technical_positions": [
             "可用均线上方",
             "邻近：向上突破 EMA20"
@@ -132295,7 +132580,7 @@
           "performance_percentile": 0.4386,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.6288,
+          "price_percentile": 0.6279,
           "technical_positions": [
             "可用均线上方",
             "邻近：向上突破 EMA20"
@@ -132326,7 +132611,7 @@
           "performance_percentile": 0.5614,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.6192,
+          "price_percentile": 0.6183,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方"
@@ -132368,7 +132653,7 @@
           "performance_percentile": 0.386,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.6438,
+          "price_percentile": 0.643,
           "technical_positions": [
             "可用均线上方",
             "邻近：突破近20日压力位"
@@ -132399,7 +132684,7 @@
           "performance_percentile": 0.2719,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.6644,
+          "price_percentile": 0.6635,
           "technical_positions": [
             "可用均线上方",
             "邻近：突破近20日压力位"
@@ -132430,7 +132715,7 @@
           "performance_percentile": 0.9298,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.6781,
+          "price_percentile": 0.6772,
           "technical_positions": [
             "可用均线上方"
           ],
@@ -132460,7 +132745,7 @@
           "performance_percentile": 0.7281,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.6452,
+          "price_percentile": 0.6443,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方"
@@ -132513,7 +132798,7 @@
           "performance_percentile": 0.9123,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.6699,
+          "price_percentile": 0.6689,
           "technical_positions": [
             "可用均线上方"
           ],
@@ -132554,7 +132839,7 @@
           "performance_percentile": 0.2193,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.6507,
+          "price_percentile": 0.6498,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方"
@@ -132596,7 +132881,7 @@
           "performance_percentile": 0.2105,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.6425,
+          "price_percentile": 0.6416,
           "technical_positions": [
             "EMA20 附近",
             "邻近：向上突破 EMA20"
@@ -132627,7 +132912,7 @@
           "performance_percentile": 0.693,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.6548,
+          "price_percentile": 0.6539,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方",
@@ -132659,7 +132944,7 @@
           "performance_percentile": 0.193,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.6493,
+          "price_percentile": 0.6484,
           "technical_positions": [
             "可用均线上方",
             "邻近：趋势评分跃升 18.7 分"
@@ -132701,7 +132986,7 @@
           "performance_percentile": 0.2018,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.6795,
+          "price_percentile": 0.6785,
           "technical_positions": [
             "可用均线上方",
             "邻近：趋势评分跃升 18.7 分"
@@ -132732,7 +133017,7 @@
           "performance_percentile": 0.0877,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.6904,
+          "price_percentile": 0.6895,
           "technical_positions": [
             "可用均线上方"
           ],
@@ -132762,7 +133047,7 @@
           "performance_percentile": 0.1667,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.6534,
+          "price_percentile": 0.6525,
           "technical_positions": [
             "EMA20 附近"
           ],
@@ -132792,7 +133077,7 @@
           "performance_percentile": 0.1579,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.6932,
+          "price_percentile": 0.6922,
           "technical_positions": [
             "可用均线上方",
             "邻近：突破近20日压力位"
@@ -132823,7 +133108,7 @@
           "performance_percentile": 0.1404,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7,
+          "price_percentile": 0.699,
           "technical_positions": [
             "可用均线上方",
             "邻近：突破近20日压力位"
@@ -132854,7 +133139,7 @@
           "performance_percentile": 0.8421,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7137,
+          "price_percentile": 0.7127,
           "technical_positions": [
             "可用均线上方"
           ],
@@ -132884,7 +133169,7 @@
           "performance_percentile": 0.7719,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7192,
+          "price_percentile": 0.7182,
           "technical_positions": [
             "可用均线上方"
           ],
@@ -132925,7 +133210,7 @@
           "performance_percentile": 0.5351,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.737,
+          "price_percentile": 0.736,
           "technical_positions": [
             "可用均线上方"
           ],
@@ -132966,10 +133251,9 @@
           "performance_percentile": 0.4474,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7507,
+          "price_percentile": 0.7497,
           "technical_positions": [
-            "可用均线上方",
-            "文章区间价格高位"
+            "可用均线上方"
           ],
           "nearby_event_date": null,
           "nearby_event_title": null,
@@ -132997,7 +133281,7 @@
           "performance_percentile": 0.807,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7411,
+          "price_percentile": 0.7401,
           "technical_positions": [
             "可用均线上方"
           ],
@@ -133027,7 +133311,7 @@
           "performance_percentile": 0.0702,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7411,
+          "price_percentile": 0.7401,
           "technical_positions": [
             "可用均线上方"
           ],
@@ -133057,7 +133341,7 @@
           "performance_percentile": 0.9035,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7726,
+          "price_percentile": 0.7715,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -133100,7 +133384,7 @@
           "performance_percentile": 0.6491,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7589,
+          "price_percentile": 0.7579,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位"
@@ -133131,7 +133415,7 @@
           "performance_percentile": 0.7193,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7438,
+          "price_percentile": 0.7428,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方",
@@ -133174,7 +133458,7 @@
           "performance_percentile": 0.8509,
           "performance_label": "高表现",
           "ema_state": "mixed",
-          "price_percentile": 0.7068,
+          "price_percentile": 0.7059,
           "technical_positions": [
             "均线结构与文章区间位置中性",
             "邻近：向上突破 EMA20"
@@ -133216,7 +133500,7 @@
           "performance_percentile": 0.3772,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.7082,
+          "price_percentile": 0.7073,
           "technical_positions": [
             "均线结构与文章区间位置中性",
             "邻近：向上突破 EMA20"
@@ -133247,7 +133531,7 @@
           "performance_percentile": 0.2281,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7603,
+          "price_percentile": 0.7592,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -133279,7 +133563,7 @@
           "performance_percentile": 0.6009,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7712,
+          "price_percentile": 0.7702,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位"
@@ -133310,7 +133594,7 @@
           "performance_percentile": 0.8158,
           "performance_label": "高表现",
           "ema_state": "mixed",
-          "price_percentile": 0.7562,
+          "price_percentile": 0.7551,
           "technical_positions": [
             "EMA20 附近",
             "文章区间价格高位",
@@ -133342,7 +133626,7 @@
           "performance_percentile": 0.4035,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.7151,
+          "price_percentile": 0.7141,
           "technical_positions": [
             "EMA50 附近",
             "邻近：趋势评分骤降 21.6 分"
@@ -133373,7 +133657,7 @@
           "performance_percentile": 0.2456,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.7342,
+          "price_percentile": 0.7332,
           "technical_positions": [
             "EMA50 附近",
             "邻近：趋势评分骤降 21.6 分"
@@ -133404,7 +133688,7 @@
           "performance_percentile": 0.6404,
           "performance_label": "中上表现",
           "ema_state": "mixed",
-          "price_percentile": 0.7219,
+          "price_percentile": 0.7209,
           "technical_positions": [
             "EMA50 附近",
             "邻近：趋势评分骤降 21.6 分"
@@ -133435,7 +133719,7 @@
           "performance_percentile": 0.4123,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.6945,
+          "price_percentile": 0.6936,
           "technical_positions": [
             "均线结构与文章区间位置中性",
             "邻近：趋势评分骤降 21.6 分"
@@ -133466,7 +133750,7 @@
           "performance_percentile": 0.7105,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7425,
+          "price_percentile": 0.7415,
           "technical_positions": [
             "EMA20 附近",
             "可用均线上方",
@@ -133498,7 +133782,7 @@
           "performance_percentile": 0.1491,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.6959,
+          "price_percentile": 0.6949,
           "technical_positions": [
             "均线结构与文章区间位置中性",
             "邻近：向下跌破 EMA50；向下跌破 EMA20"
@@ -133529,7 +133813,7 @@
           "performance_percentile": 0.0351,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7288,
+          "price_percentile": 0.7278,
           "technical_positions": [
             "EMA20/EMA50 附近",
             "可用均线上方"
@@ -133560,7 +133844,7 @@
           "performance_percentile": 0.7018,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7808,
+          "price_percentile": 0.7798,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -133592,7 +133876,7 @@
           "performance_percentile": 0.6009,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7849,
+          "price_percentile": 0.7839,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -133635,7 +133919,7 @@
           "performance_percentile": 0.3333,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.789,
+          "price_percentile": 0.788,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -133667,7 +133951,7 @@
           "performance_percentile": 0.8947,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7904,
+          "price_percentile": 0.7893,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -133710,7 +133994,7 @@
           "performance_percentile": 0.6667,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7932,
+          "price_percentile": 0.7921,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -133742,7 +134026,7 @@
           "performance_percentile": 0.5,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7973,
+          "price_percentile": 0.7975,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -133774,7 +134058,7 @@
           "performance_percentile": 0.5175,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7986,
+          "price_percentile": 0.7989,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -133806,7 +134090,7 @@
           "performance_percentile": 0.7895,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.8219,
+          "price_percentile": 0.8222,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -133838,7 +134122,7 @@
           "performance_percentile": 0.9211,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.8205,
+          "price_percentile": 0.8208,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位"
@@ -133880,7 +134164,7 @@
           "performance_percentile": 0.8333,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.8603,
+          "price_percentile": 0.8605,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -133912,7 +134196,7 @@
           "performance_percentile": 0.8596,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.8384,
+          "price_percentile": 0.8386,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -133944,7 +134228,7 @@
           "performance_percentile": 0.1316,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9,
+          "price_percentile": 0.9001,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -133976,7 +134260,7 @@
           "performance_percentile": 0.2368,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.8438,
+          "price_percentile": 0.844,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位"
@@ -134007,7 +134291,7 @@
           "performance_percentile": 0.1842,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.8877,
+          "price_percentile": 0.8878,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位"
@@ -134070,7 +134354,7 @@
           "performance_percentile": 0.7632,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9589,
+          "price_percentile": 0.959,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -134220,7 +134504,7 @@
           "performance_percentile": 0.3246,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9438,
+          "price_percentile": 0.9439,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -134252,7 +134536,7 @@
           "performance_percentile": 0.6842,
           "performance_label": "中上表现",
           "ema_state": "mixed",
-          "price_percentile": 0.9192,
+          "price_percentile": 0.9193,
           "technical_positions": [
             "EMA20 附近",
             "文章区间价格高位",
@@ -134412,7 +134696,7 @@
           "performance_percentile": 0.3947,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.989,
+          "price_percentile": 0.9891,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -134519,7 +134803,7 @@
           "performance_percentile": 0.3158,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.9315,
+          "price_percentile": 0.9316,
           "technical_positions": [
             "EMA50 附近",
             "文章区间价格高位",
@@ -134551,7 +134835,7 @@
           "performance_percentile": 0.4211,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.9712,
+          "price_percentile": 0.9713,
           "technical_positions": [
             "EMA20 附近",
             "文章区间价格高位",
@@ -134615,7 +134899,7 @@
           "performance_percentile": 0.5526,
           "performance_label": "中上表现",
           "ema_state": "mixed",
-          "price_percentile": 0.9342,
+          "price_percentile": 0.9343,
           "technical_positions": [
             "EMA50 附近",
             "文章区间价格高位"
@@ -134646,7 +134930,7 @@
           "performance_percentile": 0.9737,
           "performance_label": "高表现",
           "ema_state": "mixed",
-          "price_percentile": 0.9548,
+          "price_percentile": 0.9549,
           "technical_positions": [
             "文章区间价格高位",
             "邻近：趋势评分骤降 15.5 分"
@@ -134699,7 +134983,7 @@
           "performance_percentile": 0.6754,
           "performance_label": "中上表现",
           "ema_state": "mixed",
-          "price_percentile": 0.9055,
+          "price_percentile": 0.9056,
           "technical_positions": [
             "文章区间价格高位",
             "邻近：趋势评分骤降 15.5 分"
@@ -134730,7 +135014,7 @@
           "performance_percentile": 0.5439,
           "performance_label": "中上表现",
           "ema_state": "mixed",
-          "price_percentile": 0.8932,
+          "price_percentile": 0.8933,
           "technical_positions": [
             "文章区间价格高位",
             "邻近：趋势评分骤降 15.5 分"
@@ -134761,7 +135045,7 @@
           "performance_percentile": 0.1096,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.9301,
+          "price_percentile": 0.9302,
           "technical_positions": [
             "EMA20/EMA50 附近",
             "文章区间价格高位"
@@ -134792,7 +135076,7 @@
           "performance_percentile": 0.5088,
           "performance_label": "中上表现",
           "ema_state": "mixed",
-          "price_percentile": 0.8973,
+          "price_percentile": 0.8974,
           "technical_positions": [
             "文章区间价格高位"
           ],
@@ -134822,7 +135106,7 @@
           "performance_percentile": 0.5702,
           "performance_label": "中上表现",
           "ema_state": "mixed",
-          "price_percentile": 0.8767,
+          "price_percentile": 0.8769,
           "technical_positions": [
             "文章区间价格高位",
             "邻近：趋势评分骤降 23.8 分；历史确认的可能底部；跌破近20日支撑位"
@@ -134875,7 +135159,7 @@
           "performance_percentile": 0.1096,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.8562,
+          "price_percentile": 0.8564,
           "technical_positions": [
             "文章区间价格高位",
             "邻近：趋势评分骤降 23.8 分；历史确认的可能底部；跌破近20日支撑位"
@@ -134906,7 +135190,7 @@
           "performance_percentile": 0.6228,
           "performance_label": "中上表现",
           "ema_state": "mixed",
-          "price_percentile": 0.8616,
+          "price_percentile": 0.8618,
           "technical_positions": [
             "文章区间价格高位"
           ],
@@ -134947,7 +135231,7 @@
           "performance_percentile": 0.8772,
           "performance_label": "高表现",
           "ema_state": "mixed",
-          "price_percentile": 0.9068,
+          "price_percentile": 0.907,
           "technical_positions": [
             "EMA20/EMA50 附近",
             "文章区间价格高位"
@@ -135000,7 +135284,7 @@
           "performance_percentile": 0.0175,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.9027,
+          "price_percentile": 0.9029,
           "technical_positions": [
             "EMA20/EMA50 附近",
             "文章区间价格高位"
@@ -135031,7 +135315,7 @@
           "performance_percentile": 0.0965,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.9151,
+          "price_percentile": 0.9152,
           "technical_positions": [
             "EMA20/EMA50 附近",
             "文章区间价格高位"
@@ -135062,7 +135346,7 @@
           "performance_percentile": 0.4298,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9288,
+          "price_percentile": 0.9289,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位"
@@ -135104,7 +135388,7 @@
           "performance_percentile": 0.0439,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9274,
+          "price_percentile": 0.9275,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -135136,7 +135420,7 @@
           "performance_percentile": 0.3509,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.8918,
+          "price_percentile": 0.8919,
           "technical_positions": [
             "文章区间价格高位",
             "邻近：向下跌破 EMA50；向下跌破 EMA20"
@@ -135178,7 +135462,7 @@
           "performance_percentile": 0.3684,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.8699,
+          "price_percentile": 0.87,
           "technical_positions": [
             "文章区间价格高位"
           ],
@@ -135208,7 +135492,7 @@
           "performance_percentile": 0.0526,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.874,
+          "price_percentile": 0.8741,
           "technical_positions": [
             "文章区间价格高位"
           ],
@@ -135238,7 +135522,7 @@
           "performance_percentile": 0.614,
           "performance_label": "中上表现",
           "ema_state": "mixed",
-          "price_percentile": 0.8644,
+          "price_percentile": 0.8646,
           "technical_positions": [
             "文章区间价格高位"
           ],
@@ -135268,7 +135552,7 @@
           "performance_percentile": 0.0263,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.8644,
+          "price_percentile": 0.8646,
           "technical_positions": [
             "文章区间价格高位"
           ],
@@ -135298,7 +135582,7 @@
           "performance_percentile": 0.7807,
           "performance_label": "高表现",
           "ema_state": "mixed",
-          "price_percentile": 0.8671,
+          "price_percentile": 0.8673,
           "technical_positions": [
             "文章区间价格高位"
           ],
@@ -135339,7 +135623,7 @@
           "performance_percentile": 0.6316,
           "performance_label": "中上表现",
           "ema_state": "mixed",
-          "price_percentile": 0.8479,
+          "price_percentile": 0.8482,
           "technical_positions": [
             "文章区间价格高位"
           ],
@@ -135380,7 +135664,7 @@
           "performance_percentile": 0.4561,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.8507,
+          "price_percentile": 0.8509,
           "technical_positions": [
             "文章区间价格高位"
           ],
@@ -135421,7 +135705,7 @@
           "performance_percentile": 0.9474,
           "performance_label": "高表现",
           "ema_state": "mixed",
-          "price_percentile": 0.8521,
+          "price_percentile": 0.8523,
           "technical_positions": [
             "文章区间价格高位"
           ],
@@ -135484,7 +135768,7 @@
           "performance_percentile": 0.6579,
           "performance_label": "中上表现",
           "ema_state": "mixed",
-          "price_percentile": 0.8836,
+          "price_percentile": 0.8837,
           "technical_positions": [
             "EMA20/EMA50 附近",
             "文章区间价格高位"
@@ -135515,7 +135799,7 @@
           "performance_percentile": 0.5877,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9096,
+          "price_percentile": 0.9097,
           "technical_positions": [
             "EMA50 附近",
             "可用均线上方",
@@ -135548,7 +135832,7 @@
           "performance_percentile": 0.4649,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.8781,
+          "price_percentile": 0.8782,
           "technical_positions": [
             "EMA20/EMA50 附近",
             "文章区间价格高位",
@@ -135613,7 +135897,7 @@
           "performance_percentile": 0.4825,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.8986,
+          "price_percentile": 0.8988,
           "technical_positions": [
             "EMA20/EMA50 附近",
             "文章区间价格高位",
@@ -135645,7 +135929,7 @@
           "performance_percentile": 0.7982,
           "performance_label": "高表现",
           "ema_state": "mixed",
-          "price_percentile": 0.8466,
+          "price_percentile": 0.8468,
           "technical_positions": [
             "文章区间价格高位",
             "邻近：向下跌破 EMA50；向下跌破 EMA20"
@@ -135687,7 +135971,7 @@
           "performance_percentile": 0.5789,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9137,
+          "price_percentile": 0.9138,
           "technical_positions": [
             "EMA50 附近",
             "可用均线上方",
@@ -135730,7 +136014,7 @@
           "performance_percentile": 0.9386,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9397,
+          "price_percentile": 0.9398,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -135816,7 +136100,7 @@
           "performance_percentile": 0.4737,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9493,
+          "price_percentile": 0.9494,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -135848,7 +136132,7 @@
           "performance_percentile": 0.2632,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9534,
+          "price_percentile": 0.9535,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -135943,7 +136227,7 @@
           "performance_percentile": 0.307,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.9247,
+          "price_percentile": 0.9248,
           "technical_positions": [
             "EMA50 附近",
             "文章区间价格高位"
@@ -135974,7 +136258,7 @@
           "performance_percentile": 0.7456,
           "performance_label": "中上表现",
           "ema_state": "mixed",
-          "price_percentile": 0.9233,
+          "price_percentile": 0.9234,
           "technical_positions": [
             "EMA50 附近",
             "文章区间价格高位",
@@ -136028,7 +136312,7 @@
           "performance_percentile": 0.886,
           "performance_label": "高表现",
           "ema_state": "mixed",
-          "price_percentile": 0.8822,
+          "price_percentile": 0.8824,
           "technical_positions": [
             "文章区间价格高位",
             "邻近：趋势评分骤降 34.2 分"
@@ -136081,7 +136365,7 @@
           "performance_percentile": 1.0,
           "performance_label": "高表现",
           "ema_state": "mixed",
-          "price_percentile": 0.8726,
+          "price_percentile": 0.8728,
           "technical_positions": [
             "文章区间价格高位",
             "邻近：趋势评分骤降 34.2 分"
@@ -136134,7 +136418,7 @@
           "performance_percentile": 0.1754,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.8411,
+          "price_percentile": 0.8413,
           "technical_positions": [
             "文章区间价格高位",
             "邻近：趋势评分骤降 34.2 分"
@@ -136165,7 +136449,7 @@
           "performance_percentile": 0.0088,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.8493,
+          "price_percentile": 0.8495,
           "technical_positions": [
             "文章区间价格高位",
             "邻近：历史确认的可能底部；跌破近20日支撑位"
@@ -136196,7 +136480,7 @@
           "performance_percentile": 0.9649,
           "performance_label": "高表现",
           "ema_state": "mixed",
-          "price_percentile": 0.8329,
+          "price_percentile": 0.8331,
           "technical_positions": [
             "EMA200 附近",
             "文章区间价格高位",
@@ -136261,7 +136545,7 @@
           "performance_percentile": 0.0789,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.8342,
+          "price_percentile": 0.8345,
           "technical_positions": [
             "EMA200 附近",
             "文章区间价格高位",
@@ -136285,12 +136569,12 @@
         }
       ],
       "holder_psychology": {
-        "as_of": "2026-11-27",
-        "close": 134.07,
-        "trend_score": 53.8,
-        "return_5d": -0.0281,
-        "return_20d": -0.2173,
-        "price_percentile": 0.7918,
+        "as_of": "2026-11-30",
+        "close": 137.91,
+        "trend_score": 62.3,
+        "return_5d": 0.1176,
+        "return_20d": -0.1225,
+        "price_percentile": 0.7948,
         "ema_state": "below_all",
         "near_emas": [],
         "regime": "低位/弱势防守",
@@ -145457,6 +145741,17 @@
             "relative": false,
             "absolute": false,
             "events": []
+          },
+          {
+            "date": "2026-11-30",
+            "amount": 4813585437.33,
+            "baseline": 6649961906.5,
+            "ratio": 0.7239,
+            "change": 0.028642,
+            "abnormal": false,
+            "relative": false,
+            "absolute": false,
+            "events": []
           }
         ],
         "alerts": [
@@ -149402,7 +149697,7 @@
           "samples": 108,
           "median": 1.1993,
           "shock_rate": 0.35185185185185186,
-          "baseline_rate": 0.2
+          "baseline_rate": 0.1997264021887825
         },
         "study": [],
         "related": [
@@ -149448,7 +149743,7 @@
       "timeline_start": "2025-10-14",
       "latest_article": "2026-10-15",
       "price_start": "2026-04-02",
-      "price_end": "2026-11-27",
+      "price_end": "2026-11-30",
       "pre_ipo": true,
       "pre_ipo_through": "2026-04-01",
       "series": [
@@ -151442,6 +151737,18 @@
           "ema50": 46.566,
           "ema200": null,
           "trend_score": 32.3,
+          "trend_score_limited": false
+        },
+        {
+          "date": "2026-11-30",
+          "open": 40.215,
+          "high": 42.0,
+          "low": 39.95,
+          "close": 40.93,
+          "ema20": 40.794,
+          "ema50": 46.345,
+          "ema200": null,
+          "trend_score": 56.5,
           "trend_score_limited": false
         }
       ],
@@ -155577,7 +155884,7 @@
           "performance_percentile": 0.4937,
           "performance_label": "普通表现",
           "ema_state": "no_price",
-          "price_percentile": 0.0181,
+          "price_percentile": 0.018,
           "technical_positions": [
             "文章区间价格低位",
             "邻近：单日上涨 10.3%"
@@ -155608,7 +155915,7 @@
           "performance_percentile": 0.4177,
           "performance_label": "普通表现",
           "ema_state": "no_price",
-          "price_percentile": 0.0361,
+          "price_percentile": 0.0359,
           "technical_positions": [
             "文章区间价格低位",
             "邻近：单日上涨 10.3%"
@@ -155639,7 +155946,7 @@
           "performance_percentile": 0.1392,
           "performance_label": "普通表现",
           "ema_state": "no_price",
-          "price_percentile": 0.0301,
+          "price_percentile": 0.0299,
           "technical_positions": [
             "文章区间价格低位",
             "邻近：单日上涨 10.3%"
@@ -155670,7 +155977,7 @@
           "performance_percentile": 0.8481,
           "performance_label": "高表现",
           "ema_state": "no_price",
-          "price_percentile": 0.1024,
+          "price_percentile": 0.1018,
           "technical_positions": [
             "文章区间价格低位"
           ],
@@ -155700,7 +156007,7 @@
           "performance_percentile": 0.0633,
           "performance_label": "普通表现",
           "ema_state": "no_price",
-          "price_percentile": 0.1506,
+          "price_percentile": 0.1497,
           "technical_positions": [
             "文章区间价格低位"
           ],
@@ -155730,7 +156037,7 @@
           "performance_percentile": 0.038,
           "performance_label": "普通表现",
           "ema_state": "no_price",
-          "price_percentile": 0.1386,
+          "price_percentile": 0.1377,
           "technical_positions": [
             "文章区间价格低位",
             "邻近：突破近20日压力位"
@@ -155761,7 +156068,7 @@
           "performance_percentile": 0.3924,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.1928,
+          "price_percentile": 0.1916,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格低位",
@@ -155793,7 +156100,7 @@
           "performance_percentile": 0.7975,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.2169,
+          "price_percentile": 0.2216,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格低位",
@@ -155825,7 +156132,7 @@
           "performance_percentile": 0.8354,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.3193,
+          "price_percentile": 0.3234,
           "technical_positions": [
             "可用均线上方",
             "邻近：单日上涨 13.4%；突破近20日压力位"
@@ -155856,7 +156163,7 @@
           "performance_percentile": 0.3291,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.4458,
+          "price_percentile": 0.4491,
           "technical_positions": [
             "可用均线上方",
             "邻近：单日上涨 13.4%；突破近20日压力位"
@@ -155887,7 +156194,7 @@
           "performance_percentile": 0.5823,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.3494,
+          "price_percentile": 0.3533,
           "technical_positions": [
             "可用均线上方"
           ],
@@ -155917,7 +156224,7 @@
           "performance_percentile": 0.7595,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.759,
+          "price_percentile": 0.7605,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -155949,7 +156256,7 @@
           "performance_percentile": 0.6076,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7892,
+          "price_percentile": 0.7904,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -155981,7 +156288,7 @@
           "performance_percentile": 0.7722,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9217,
+          "price_percentile": 0.9222,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -156013,7 +156320,7 @@
           "performance_percentile": 0.3671,
           "performance_label": "普通表现",
           "ema_state": "below_all",
-          "price_percentile": 0.5723,
+          "price_percentile": 0.5749,
           "technical_positions": [
             "可用均线下方",
             "邻近：单日下跌 15.1%；向下跌破 EMA20"
@@ -156044,7 +156351,7 @@
           "performance_percentile": 0.6835,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7651,
+          "price_percentile": 0.7665,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -156076,7 +156383,7 @@
           "performance_percentile": 0.2911,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9036,
+          "price_percentile": 0.9042,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -156108,7 +156415,7 @@
           "performance_percentile": 0.3165,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9639,
+          "price_percentile": 0.9641,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -156172,7 +156479,7 @@
           "performance_percentile": 0.9747,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9337,
+          "price_percentile": 0.9341,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -156247,7 +156554,7 @@
           "performance_percentile": 0.5443,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.9759,
+          "price_percentile": 0.976,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -156279,7 +156586,7 @@
           "performance_percentile": 1.0,
           "performance_label": "高表现",
           "ema_state": "mixed",
-          "price_percentile": 0.9157,
+          "price_percentile": 0.9162,
           "technical_positions": [
             "文章区间价格高位",
             "邻近：向下跌破 EMA20"
@@ -156321,7 +156628,7 @@
           "performance_percentile": 0.0127,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.7771,
+          "price_percentile": 0.7784,
           "technical_positions": [
             "文章区间价格高位",
             "邻近：向下跌破 EMA20"
@@ -156352,7 +156659,7 @@
           "performance_percentile": 0.8734,
           "performance_label": "高表现",
           "ema_state": "mixed",
-          "price_percentile": 0.8916,
+          "price_percentile": 0.8922,
           "technical_positions": [
             "文章区间价格高位",
             "邻近：回踩 EMA50 后收回"
@@ -156383,7 +156690,7 @@
           "performance_percentile": 0.9873,
           "performance_label": "高表现",
           "ema_state": "mixed",
-          "price_percentile": 0.7711,
+          "price_percentile": 0.7725,
           "technical_positions": [
             "文章区间价格高位",
             "邻近：回踩 EMA50 后收回"
@@ -156414,7 +156721,7 @@
           "performance_percentile": 0.9241,
           "performance_label": "高表现",
           "ema_state": "mixed",
-          "price_percentile": 0.8855,
+          "price_percentile": 0.8862,
           "technical_positions": [
             "文章区间价格高位",
             "邻近：回踩 EMA50 后收回"
@@ -156445,7 +156752,7 @@
           "performance_percentile": 0.9494,
           "performance_label": "高表现",
           "ema_state": "below_all",
-          "price_percentile": 0.6386,
+          "price_percentile": 0.6407,
           "technical_positions": [
             "可用均线下方",
             "邻近：趋势评分骤降 24.1 分；跌破近20日支撑位"
@@ -156487,7 +156794,7 @@
           "performance_percentile": 0.9367,
           "performance_label": "高表现",
           "ema_state": "mixed",
-          "price_percentile": 0.8012,
+          "price_percentile": 0.8024,
           "technical_positions": [
             "文章区间价格高位",
             "邻近：趋势评分骤降 24.1 分；跌破近20日支撑位"
@@ -156540,7 +156847,7 @@
           "performance_percentile": 0.7342,
           "performance_label": "中上表现",
           "ema_state": "below_all",
-          "price_percentile": 0.6566,
+          "price_percentile": 0.6587,
           "technical_positions": [
             "可用均线下方",
             "邻近：趋势评分骤降 24.1 分；跌破近20日支撑位"
@@ -156571,7 +156878,7 @@
           "performance_percentile": 0.4557,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.6988,
+          "price_percentile": 0.7006,
           "technical_positions": [
             "EMA50 附近"
           ],
@@ -156601,7 +156908,7 @@
           "performance_percentile": 0.2025,
           "performance_label": "普通表现",
           "ema_state": "below_all",
-          "price_percentile": 0.6867,
+          "price_percentile": 0.6886,
           "technical_positions": [
             "EMA50 附近",
             "可用均线下方"
@@ -156632,7 +156939,7 @@
           "performance_percentile": 0.443,
           "performance_label": "普通表现",
           "ema_state": "below_all",
-          "price_percentile": 0.2349,
+          "price_percentile": 0.2395,
           "technical_positions": [
             "可用均线下方",
             "文章区间价格低位",
@@ -156664,7 +156971,7 @@
           "performance_percentile": 0.2658,
           "performance_label": "普通表现",
           "ema_state": "below_all",
-          "price_percentile": 0.4277,
+          "price_percentile": 0.4311,
           "technical_positions": [
             "可用均线下方",
             "邻近：历史确认的可能底部；跌破近20日支撑位"
@@ -156695,7 +157002,7 @@
           "performance_percentile": 0.3038,
           "performance_label": "普通表现",
           "ema_state": "below_all",
-          "price_percentile": 0.5301,
+          "price_percentile": 0.5329,
           "technical_positions": [
             "EMA20 附近",
             "可用均线下方",
@@ -156727,7 +157034,7 @@
           "performance_percentile": 0.7848,
           "performance_label": "高表现",
           "ema_state": "below_all",
-          "price_percentile": 0.4036,
+          "price_percentile": 0.4072,
           "technical_positions": [
             "可用均线下方",
             "邻近：趋势评分骤降 27.1 分"
@@ -156769,7 +157076,7 @@
           "performance_percentile": 0.5063,
           "performance_label": "中上表现",
           "ema_state": "below_all",
-          "price_percentile": 0.3434,
+          "price_percentile": 0.3473,
           "technical_positions": [
             "可用均线下方"
           ],
@@ -156799,7 +157106,7 @@
           "performance_percentile": 0.557,
           "performance_label": "中上表现",
           "ema_state": "mixed",
-          "price_percentile": 0.5241,
+          "price_percentile": 0.5269,
           "technical_positions": [
             "EMA50 附近"
           ],
@@ -156829,7 +157136,7 @@
           "performance_percentile": 0.6709,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.6265,
+          "price_percentile": 0.6287,
           "technical_positions": [
             "可用均线上方"
           ],
@@ -156859,7 +157166,7 @@
           "performance_percentile": 0.8987,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.6446,
+          "price_percentile": 0.6467,
           "technical_positions": [
             "可用均线上方",
             "邻近：趋势评分跃升 50.9 分；突破近20日压力位"
@@ -156934,7 +157241,7 @@
           "performance_percentile": 0.8101,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.753,
+          "price_percentile": 0.7545,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -156988,7 +157295,7 @@
           "performance_percentile": 0.2785,
           "performance_label": "普通表现",
           "ema_state": "mixed",
-          "price_percentile": 0.5542,
+          "price_percentile": 0.5569,
           "technical_positions": [
             "EMA20/EMA50 附近",
             "邻近：趋势评分跃升 50.9 分；突破近20日压力位"
@@ -157019,7 +157326,7 @@
           "performance_percentile": 0.5316,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.6627,
+          "price_percentile": 0.6647,
           "technical_positions": [
             "可用均线上方",
             "邻近：趋势评分跃升 50.9 分；突破近20日压力位"
@@ -157050,7 +157357,7 @@
           "performance_percentile": 0.4051,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.6687,
+          "price_percentile": 0.6707,
           "technical_positions": [
             "可用均线上方",
             "邻近：向下跌破 EMA50"
@@ -157114,7 +157421,7 @@
           "performance_percentile": 0.6582,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.5904,
+          "price_percentile": 0.5928,
           "technical_positions": [
             "EMA20/EMA50 附近",
             "可用均线上方",
@@ -157157,7 +157464,7 @@
           "performance_percentile": 0.2532,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7229,
+          "price_percentile": 0.7246,
           "technical_positions": [
             "可用均线上方",
             "邻近：趋势评分跃升 18.2 分；向上突破 EMA50；向上突破 EMA20"
@@ -157188,7 +157495,7 @@
           "performance_percentile": 0.1899,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7048,
+          "price_percentile": 0.7066,
           "technical_positions": [
             "可用均线上方"
           ],
@@ -157218,7 +157525,7 @@
           "performance_percentile": 0.1139,
           "performance_label": "普通表现",
           "ema_state": "below_all",
-          "price_percentile": 0.5361,
+          "price_percentile": 0.5389,
           "technical_positions": [
             "可用均线下方",
             "邻近：趋势评分骤降 23.2 分"
@@ -157249,7 +157556,7 @@
           "performance_percentile": 0.6329,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7169,
+          "price_percentile": 0.7186,
           "technical_positions": [
             "可用均线上方",
             "邻近：趋势评分骤降 23.2 分"
@@ -157280,7 +157587,7 @@
           "performance_percentile": 0.4304,
           "performance_label": "普通表现",
           "ema_state": "above_all",
-          "price_percentile": 0.8795,
+          "price_percentile": 0.8802,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -157312,7 +157619,7 @@
           "performance_percentile": 0.6456,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.8373,
+          "price_percentile": 0.8383,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -157344,7 +157651,7 @@
           "performance_percentile": 0.6203,
           "performance_label": "中上表现",
           "ema_state": "above_all",
-          "price_percentile": 0.7831,
+          "price_percentile": 0.7844,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -157387,7 +157694,7 @@
           "performance_percentile": 0.8608,
           "performance_label": "高表现",
           "ema_state": "above_all",
-          "price_percentile": 0.8494,
+          "price_percentile": 0.8503,
           "technical_positions": [
             "可用均线上方",
             "文章区间价格高位",
@@ -157430,7 +157737,7 @@
           "performance_percentile": 0.0253,
           "performance_label": "普通表现",
           "ema_state": "below_all",
-          "price_percentile": 0.6265,
+          "price_percentile": 0.6287,
           "technical_positions": [
             "可用均线下方",
             "邻近：趋势评分骤降 21.5 分；向下跌破 EMA50；向下跌破 EMA20"
@@ -157461,7 +157768,7 @@
           "performance_percentile": 0.8228,
           "performance_label": "高表现",
           "ema_state": "below_all",
-          "price_percentile": 0.4578,
+          "price_percentile": 0.4611,
           "technical_positions": [
             "可用均线下方",
             "邻近：趋势评分骤降 47.5 分"
@@ -157492,7 +157799,7 @@
           "performance_percentile": 0.7089,
           "performance_label": "中上表现",
           "ema_state": "below_all",
-          "price_percentile": 0.3554,
+          "price_percentile": 0.3593,
           "technical_positions": [
             "可用均线下方",
             "邻近：趋势评分骤降 47.5 分"
@@ -157523,7 +157830,7 @@
           "performance_percentile": 0.0506,
           "performance_label": "普通表现",
           "ema_state": "below_all",
-          "price_percentile": 0.3373,
+          "price_percentile": 0.3413,
           "technical_positions": [
             "可用均线下方",
             "邻近：趋势评分骤降 47.5 分"
@@ -157546,14 +157853,16 @@
         }
       ],
       "holder_psychology": {
-        "as_of": "2026-11-27",
-        "close": 37.57,
-        "trend_score": 32.3,
-        "return_5d": -0.0224,
-        "return_20d": -0.274,
-        "price_percentile": 0.1325,
-        "ema_state": "below_all",
-        "near_emas": [],
+        "as_of": "2026-11-30",
+        "close": 40.93,
+        "trend_score": 56.5,
+        "return_5d": 0.2269,
+        "return_20d": -0.1475,
+        "price_percentile": 0.2036,
+        "ema_state": "mixed",
+        "near_emas": [
+          20
+        ],
         "regime": "低位/弱势防守",
         "headline": "套牢、补仓与止损之间的决策压力",
         "mindset": "持仓者更容易锚定原成本并等待回本，同时担心继续下跌；任何反弹都可能触发“减仓还是再等等”的冲突。",
@@ -157569,25 +157878,25 @@
         ],
         "historical_basis": [
           {
-            "date": "2026-07-13",
-            "securities_trades": 4260,
-            "site_share": 0.0039,
-            "position": "可用均线下方；邻近：趋势评分骤降 24.1 分；跌破近20日支撑位"
+            "date": "2026-07-01",
+            "securities_trades": 7324,
+            "site_share": 0.0067,
+            "position": "文章区间价格高位；邻近：向下跌破 EMA20"
           },
           {
-            "date": "2026-10-13",
-            "securities_trades": 2731,
-            "site_share": 0.0025,
-            "position": "可用均线下方；邻近：趋势评分骤降 47.5 分"
+            "date": "2026-07-07",
+            "securities_trades": 6401,
+            "site_share": 0.0058,
+            "position": "文章区间价格高位；邻近：回踩 EMA50 后收回"
           },
           {
-            "date": "2026-08-06",
-            "securities_trades": 2434,
-            "site_share": 0.0023,
-            "position": "可用均线下方；邻近：趋势评分骤降 27.1 分"
+            "date": "2026-07-14",
+            "securities_trades": 3991,
+            "site_share": 0.0036,
+            "position": "文章区间价格高位；邻近：趋势评分骤降 24.1 分；跌破近20日支撑位"
           }
         ],
-        "matching_high_bubble_days": 3,
+        "matching_high_bubble_days": 5,
         "confidence": "中等",
         "disclaimer": "基于存储主题文章表现及 US.DRAM 代理走势推导的交易者心理假设；不代表代理 ETF 的真实持仓成本、成分股用户心理或用户调研，不构成投资建议。"
       },
@@ -159818,6 +160127,17 @@
             "relative": false,
             "absolute": false,
             "events": []
+          },
+          {
+            "date": "2026-11-30",
+            "amount": 1917386210.0,
+            "baseline": 1847396398.5,
+            "ratio": 1.0379,
+            "change": 0.089433,
+            "abnormal": false,
+            "relative": false,
+            "absolute": false,
+            "events": []
           }
         ],
         "alerts": [],
@@ -159839,7 +160159,7 @@
       "price_code": "US.QQQ",
       "timeline_start": "2024-01-02",
       "price_start": "2024-01-02",
-      "price_end": "2026-11-27",
+      "price_end": "2026-11-30",
       "series": [
         {
           "date": "2024-01-02",
@@ -167140,6 +167460,16 @@
           "ema20": 664.09,
           "ema50": 688.725,
           "ema200": 679.986
+        },
+        {
+          "date": "2026-11-30",
+          "open": 655.79,
+          "high": 661.76,
+          "low": 653.39,
+          "close": 658.15,
+          "ema20": 663.524,
+          "ema50": 687.526,
+          "ema200": 679.769
         }
       ],
       "pre_ipo": false,
@@ -168471,16 +168801,33 @@
           "close": 647.05
         },
         {
-          "date": "2026-11-20",
+          "date": "2026-11-16",
           "kind": "breakdown",
           "kind_label": "跌破关键位置",
           "direction": -1,
-          "title": "跌破近20日支撑位",
+          "title": "向下跌破 EMA200",
           "reasons": [
+            "近3个交易日由 EMA200 上方转到下方；收盘低于均线 3.1%，达到 0.9% 有效跌破要求（0.8% 与 0.35×ATR% 取高）"
+          ],
+          "severity": 3,
+          "related_kinds": [
+            "breakdown"
+          ],
+          "close": 661.75
+        },
+        {
+          "date": "2026-11-20",
+          "kind": "pivot",
+          "kind_label": "可能的顶部/底部",
+          "direction": 1,
+          "title": "历史确认的可能底部；跌破近20日支撑位",
+          "reasons": [
+            "9日局部低点；RSI 27；随后5个交易日最多反弹 8.2%",
             "收盘低于此前20日最低价 1% 以上"
           ],
           "severity": 3,
           "related_kinds": [
+            "pivot",
             "breakdown"
           ],
           "close": 608.45
@@ -177980,7 +178327,14 @@
             "abnormal": false,
             "relative": false,
             "absolute": false,
-            "events": []
+            "events": [
+              {
+                "title": "向下跌破 EMA200",
+                "category": "技术事件",
+                "url": null,
+                "announce": null
+              }
+            ]
           },
           {
             "date": "2026-11-17",
@@ -178033,7 +178387,7 @@
             "absolute": true,
             "events": [
               {
-                "title": "跌破近20日支撑位",
+                "title": "历史确认的可能底部；跌破近20日支撑位",
                 "category": "技术事件",
                 "url": null,
                 "announce": null
@@ -178086,6 +178440,17 @@
             "baseline": 36892392023.0,
             "ratio": 0.6197,
             "change": 0.026911,
+            "abnormal": false,
+            "relative": false,
+            "absolute": false,
+            "events": []
+          },
+          {
+            "date": "2026-11-30",
+            "amount": 33164194964.5,
+            "baseline": 36892392023.0,
+            "ratio": 0.8989,
+            "change": 0.010999,
             "abnormal": false,
             "relative": false,
             "absolute": false,
@@ -181859,10 +182224,10 @@
         ],
         "watch": true,
         "evidence": {
-          "samples": 83,
-          "median": 1.1355,
-          "shock_rate": 0.25301204819277107,
-          "baseline_rate": 0.10684931506849316
+          "samples": 84,
+          "median": 1.1338,
+          "shock_rate": 0.25,
+          "baseline_rate": 0.106703146374829
         },
         "study": [],
         "related": [
@@ -181882,7 +182247,7 @@
       "price_code": "US.XLE",
       "timeline_start": "2024-01-02",
       "price_start": "2024-01-02",
-      "price_end": "2026-11-27",
+      "price_end": "2026-11-30",
       "series": [
         {
           "date": "2024-01-02",
@@ -189183,6 +189548,16 @@
           "ema20": 62.755,
           "ema50": 63.528,
           "ema200": 58.886
+        },
+        {
+          "date": "2026-11-30",
+          "open": 62.275,
+          "high": 62.68,
+          "low": 62.185,
+          "close": 62.22,
+          "ema20": 62.704,
+          "ema50": 63.477,
+          "ema200": 58.919
         }
       ],
       "pre_ipo": false,
@@ -199904,6 +200279,24 @@
             "relative": false,
             "absolute": false,
             "events": []
+          },
+          {
+            "date": "2026-11-30",
+            "amount": 1643362588.0,
+            "baseline": 2064144478.0,
+            "ratio": 0.7961,
+            "change": 0.008918,
+            "abnormal": false,
+            "relative": false,
+            "absolute": false,
+            "events": [
+              {
+                "title": "OPEC+ 会议后的首个美股交易日",
+                "category": "OPEC+会议",
+                "url": "https://www.opec.org/pr-detail/620-1-november-2026.html",
+                "announce": "2026-11-29"
+              }
+            ]
           }
         ],
         "alerts": [
@@ -202124,7 +202517,7 @@
           "samples": 83,
           "median": 1.1234,
           "shock_rate": 0.21686746987951808,
-          "baseline_rate": 0.10684931506849316
+          "baseline_rate": 0.106703146374829
         },
         "study": [],
         "related": [
@@ -202140,7 +202533,7 @@
       "price_code": "US.IGV",
       "timeline_start": "2024-01-02",
       "price_start": "2024-01-02",
-      "price_end": "2026-11-27",
+      "price_end": "2026-11-30",
       "series": [
         {
           "date": "2024-01-02",
@@ -209441,6 +209834,16 @@
           "ema20": 99.066,
           "ema50": 101.973,
           "ema200": 99.471
+        },
+        {
+          "date": "2026-11-30",
+          "open": 98.115,
+          "high": 99.96,
+          "low": 97.7,
+          "close": 98.75,
+          "ema20": 99.036,
+          "ema50": 101.847,
+          "ema200": 99.464
         }
       ],
       "pre_ipo": false,
@@ -220429,6 +220832,17 @@
             "relative": false,
             "absolute": false,
             "events": []
+          },
+          {
+            "date": "2026-11-30",
+            "amount": 1190612819.0,
+            "baseline": 873638658.5,
+            "ratio": 1.3628,
+            "change": 0.012509,
+            "abnormal": false,
+            "relative": false,
+            "absolute": false,
+            "events": []
           }
         ],
         "alerts": [
@@ -224481,7 +224895,7 @@
           "samples": 91,
           "median": 1.3158,
           "shock_rate": 0.3626373626373626,
-          "baseline_rate": 0.2054794520547945
+          "baseline_rate": 0.2051983584131327
         },
         "study": [],
         "related": [
@@ -224499,7 +224913,7 @@
       "price_code": "US.GLD",
       "timeline_start": "2024-01-02",
       "price_start": "2024-01-02",
-      "price_end": "2026-11-27",
+      "price_end": "2026-11-30",
       "series": [
         {
           "date": "2024-01-02",
@@ -231800,6 +232214,16 @@
           "ema20": 348.431,
           "ema50": 365.042,
           "ema200": 384.792
+        },
+        {
+          "date": "2026-11-30",
+          "open": 331.258,
+          "high": 335.38,
+          "low": 331.04,
+          "close": 332.15,
+          "ema20": 346.881,
+          "ema50": 363.752,
+          "ema200": 384.268
         }
       ],
       "pre_ipo": false,
@@ -242344,6 +242768,17 @@
             "relative": false,
             "absolute": false,
             "events": []
+          },
+          {
+            "date": "2026-11-30",
+            "amount": 3078162924.0,
+            "baseline": 3606457456.0,
+            "ratio": 0.8535,
+            "change": -0.006728,
+            "abnormal": false,
+            "relative": false,
+            "absolute": false,
+            "events": []
           }
         ],
         "alerts": [
@@ -246762,7 +247197,7 @@
           "samples": 107,
           "median": 1.1315,
           "shock_rate": 0.27102803738317754,
-          "baseline_rate": 0.18904109589041096
+          "baseline_rate": 0.18878248974008208
         },
         "study": [],
         "related": [
@@ -246778,7 +247213,7 @@
       "price_code": "US.USO",
       "timeline_start": "2024-01-02",
       "price_start": "2024-01-02",
-      "price_end": "2026-11-27",
+      "price_end": "2026-11-30",
       "series": [
         {
           "date": "2024-01-02",
@@ -254079,6 +254514,16 @@
           "ema20": 143.242,
           "ema50": 145.955,
           "ema200": 128.825
+        },
+        {
+          "date": "2026-11-30",
+          "open": 141.03,
+          "high": 141.05,
+          "low": 136.95,
+          "close": 137.47,
+          "ema20": 142.693,
+          "ema50": 145.622,
+          "ema200": 128.911
         }
       ],
       "pre_ipo": false,
@@ -265710,6 +266155,24 @@
             "relative": false,
             "absolute": false,
             "events": []
+          },
+          {
+            "date": "2026-11-30",
+            "amount": 527836292.0,
+            "baseline": 583554394.5,
+            "ratio": 0.9045,
+            "change": -0.002178,
+            "abnormal": false,
+            "relative": false,
+            "absolute": false,
+            "events": [
+              {
+                "title": "OPEC+ 会议后的首个美股交易日",
+                "category": "OPEC+会议",
+                "url": "https://www.opec.org/pr-detail/620-1-november-2026.html",
+                "announce": "2026-11-29"
+              }
+            ]
           }
         ],
         "alerts": [
@@ -268812,7 +269275,7 @@
           "samples": 99,
           "median": 1.1334,
           "shock_rate": 0.3434343434343434,
-          "baseline_rate": 0.1780821917808219
+          "baseline_rate": 0.17783857729138167
         },
         "study": [],
         "related": [
