@@ -5,5 +5,12 @@
 #etfBreadth svg text { fill:#607278; font-size:11px; }
 #etfBreadth [data-breadth="legend"] { display:flex; gap:14px; flex-wrap:wrap; font-size:12px; margin:12px 0 3px; }
 #etfBreadth .breadth-selected { background:#eef7f2; }
-#etfBreadth [data-symbol] { border:0; background:none; font:inherit; color:#17625e; cursor:pointer; padding:3px 5px; }
+#etfBreadth tbody [data-symbol] { border:0; background:none; font:inherit; color:#17625e; cursor:pointer; padding:3px 5px; }
 #etfBreadth [data-breadth="signals"] { margin:.4em 0; padding-left:1.4em; font-size:12px; }
+
+.etf-symbols { display:flex; flex-wrap:wrap; align-items:center; gap:5px; }
+.etf-symbols[hidden] { display:none; }
+.etf-symbols button { padding:5px 10px; min-height:32px; border:1px solid #ccdcd5; border-radius:7px; background:#fff; color:#244741; font:inherit; font-size:12px; font-weight:650; cursor:pointer; }
+.etf-symbols button:hover { border-color:#126d67; }
+.etf-symbols button[aria-pressed="true"] { background:#126d67; border-color:#126d67; color:white; }
+.etf-symbols button:focus-visible { outline:2px solid #126d67; outline-offset:2px; }

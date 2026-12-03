@@ -7,10 +7,12 @@
   const stamp=s=>s?String(s).replace('T',' ').replace(/\+\d\d:\d\d$/,''):'尚未更新';
   const marketName={HK:'港股',US:'美股',KR:'韩股'};
   const filterName={all:'全部标的',new:'最新缺口','new-up':'最新向上','new-down':'最新向下','run-up':'连续向上','run-down':'连续向下'};
-  let data={rows:[],counts:{},market_sessions:{}},windowRows=[],windowSize=50,market='ALL',filter='all',selected='',chartConfig=null,running=false,completedAt='',pollTimer;
+  let data={rows:[],counts:{},market_sessions:{}},windowRows=[],windowSize=50,market='ALL',filter='all',selected=new URLSearchParams(location.search).get('symbol')||'',chartConfig=null,running=false,completedAt='',pollTimer;
   let pinnedCodes=new Set(),pinsReady=false,pinSaving=false,pinRevision=0;
   const local=['127.0.0.1','localhost'].includes(location.hostname);
-  const fresh=r=>!r.stale&&r.bar_date&&r.bar_date===r.expected_session;
+  let refreshFailed=false;
+  const fresh=r=>!refreshFailed&&!r.stale&&!r.error&&r.bar_count>0&&r.bar_date&&
+    r.bar_date===r.expected_session&&r.expected_session===data.market_sessions?.[r.market];
   const newest=r=>fresh(r)?(r.new_gaps||[]):[];
   const hasNew=(r,direction)=>newest(r).some(g=>!direction||g.direction===direction);
   const gapInterval=g=>`${fmt(g.remaining_low)} – ${fmt(g.remaining_high)}`;
@@ -33,12 +35,24 @@
     });
   }
   function renderAlerts(){
-    const rows=contextRows().filter(matchesFilter).filter(r=>hasNew(r));
-    const events=rows.flatMap(r=>newest(r).map(g=>({row:r,gap:g}))).sort((a,b)=>b.gap.size_pct-a.gap.size_pct);
+    const scope=contextRows().filter(r=>!filter.startsWith('run-')||matchesFilter(r));
+    const verified=scope.filter(fresh);
+    const rows=verified.filter(matchesFilter).filter(r=>hasNew(r));
+    const events=rows.flatMap(r=>newest(r).filter(g=>!['new-up','new-down'].includes(filter)||filter==='new-'+g.direction)
+      .map(g=>({row:r,gap:g}))).sort((a,b)=>b.gap.size_pct-a.gap.size_pct);
     const up=events.filter(x=>x.gap.direction==='up').length,down=events.length-up;
     $('urgent').classList.toggle('quiet',!events.length);
-    $('alert-title').textContent=events.length?`${rows.length} 只标的出现最新缺口，请重点关注`:'当前筛选下，最近已收盘交易日暂无新缺口';
-    $('alert-note').textContent=events.length?`向上 ${up} 个 · 向下 ${down} 个。手动置顶优先，其余按连续缺口数量从多到少排列${events.length>6?'；这里先展示幅度最大的 6 个':''}。点击提醒查看前复权日 K 与缺口区间。`:(data.rows.length?'按各市场自己的最近已收盘日期检查。行情未跟上或本次刷新失败的标的不参与最新提醒。':'点击“刷新日 K 与缺口”开始监控。');
+    const pending=scope.length-verified.length;
+    let title='当前筛选范围没有标的';
+    if(scope.length){
+      const label=filter==='new-up'?'向上缺口':filter==='new-down'?'向下缺口':'缺口';
+      title=events.length?`${rows.length} 只标的出现最新${label}`:
+        verified.length?`已核验标的暂无新${label}`:'行情待更新，尚无法判断有无新缺口';
+    }
+    $('alert-title').textContent=title;
+    const coverage=`当前范围 ${scope.length} 只 · 已核验 ${verified.length} 只 · 待更新 ${pending} 只`;
+    const detail=events.length?`向上 ${up} 个 · 向下 ${down} 个${events.length>6?' · 展示幅度最大的 6 个':''}`:'按下列各市场快照交易日核验';
+    $('alert-note').textContent=coverage+'。'+detail+'。';
     $('sessions').innerHTML=['HK','US','KR'].map(m=>`<span>${marketName[m]}已收盘 · ${esc(data.market_sessions?.[m]||'待获取')}</span>`).join('');
     $('alerts').innerHTML=events.slice(0,6).map(({row:r,gap:g})=>`<button class="alert-card ${g.direction}" data-open="${esc(r.code)}"><span class="alert-name">${esc(r.name)}<small>${esc(r.code)} · ${g.date} · ${gapInterval(g)}</small></span><span class="alert-badge ${g.direction==='up'?'up-text':'down-text'}">${g.direction==='up'?'↑ 向上':'↓ 向下'} ${fmt(g.size_pct)}%</span></button>`).join('');
     $('show-new').textContent=events.length?`查看这 ${rows.length} 只最新缺口 ↓`:'只看最新缺口 ↓';
@@ -56,8 +70,8 @@
     $('latest-up').textContent=scope.filter(r=>hasNew(r,'up')).length+' 只';$('latest-down').textContent=scope.filter(r=>hasNew(r,'down')).length+' 只';
     $('run-up-count').textContent=scope.filter(r=>r.latest_run.direction==='up').length+' 只';$('run-down-count').textContent=scope.filter(r=>r.latest_run.direction==='down').length+' 只';
     document.querySelectorAll('[data-window]').forEach(b=>{const active=Number(b.dataset.window)===windowSize;b.classList.toggle('selected',active);b.setAttribute('aria-pressed',String(active));});
-    $('types').textContent=`股票 ${data.type_counts?.STOCK??data.rows.filter(r=>r.instrument_type!=='ETF').length} · 普通 ETF ${data.type_counts?.ETF??0}`;
-    $('health').textContent=`日K日期正常 ${valid.length} / ${data.rows.length}`;$('pool-info').textContent=`自选股池 ${stamp(data.pool_updated_at)} · 股票无市值门槛`;
+    $('types').textContent=`股票 ${data.type_counts?.STOCK??data.rows.filter(r=>r.instrument_type!=='ETF').length} · ETF ${data.type_counts?.ETF??0}`;
+    $('health').textContent=`日K日期正常 ${valid.length} / ${data.rows.length}`;$('pool-info').textContent=`指定监控池 · ${stamp(data.pool_updated_at)}`;
   }
   function render(){
     $('tooltip').hidden=true;
@@ -131,8 +145,12 @@
     if(!local)return;
     try{const response=await fetch('/api/watchlist-gap/status?ts='+Date.now(),{cache:'no-store'});if(!response.ok)throw new Error(`刷新服务不可用 (${response.status})`);const s=await response.json();running=s.state==='running';$('refresh').disabled=running;$('job').hidden=!running;
       if(running){$('job-message').textContent=s.message||'正在刷新';$('job-count').textContent=s.total?`${s.done} / ${s.total}`:'';$('job-progress').value=s.total?100*s.done/s.total:0;}
+      if(refreshFailed!==(s.state==='failed')){refreshFailed=s.state==='failed';render();}
       if(s.state==='failed')showError('刷新失败：'+s.message+'。上次成功数据已保留，可重试。');
-      if(s.state==='complete'&&s.updated_at!==completedAt){completedAt=s.updated_at;await load();$('error').hidden=true;}
+      if(s.state==='complete'&&s.updated_at!==completedAt){
+        if(!s.started_at||data.started_at!==s.started_at)await load();
+        completedAt=s.updated_at;$('error').hidden=true;
+      }
     }catch(e){showError(e.message);$('refresh').disabled=false;}
     try{await loadPins();}catch(e){pinFeedback('置顶设置读取失败：'+e.message+'。',true);}
     clearTimeout(pollTimer);pollTimer=setTimeout(status,running?2500:15000);
@@ -153,5 +171,5 @@
   });
   $('chart').addEventListener('pointerleave',()=>{$('tooltip').hidden=true;$('chart').querySelector('.cursor')?.setAttribute('visibility','hidden');});
   if(!local){$('refresh').disabled=true;$('refresh').textContent='请在本机看板刷新';}
-  load().then(status).catch(e=>{showError(e.message);status();});
+  load().then(()=>{if(location.hash==='#detail'&&selected===new URLSearchParams(location.search).get('symbol'))select(selected);return status()}).catch(e=>{showError(e.message);status();});
 })();

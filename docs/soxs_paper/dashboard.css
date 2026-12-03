@@ -5,3 +5,26 @@
 .session-status{font-style:normal;font-size:9px;padding:2px 5px;border-radius:5px;background:#edf1f4;color:#75848b}.session-status.live{background:#dff2e6;color:#167859}.session-status.delayed,.session-status.unverified{background:#fff0d6;color:#9c762c}.extended-context{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;border-top:1px solid var(--line);padding-top:15px;margin-top:15px}.extended-context>div{display:grid;gap:4px;font-size:11px}.extended-context b{color:var(--teal)}.extended-context small{color:var(--muted);font-size:10px}@media(max-width:650px){.extended-context{grid-template-columns:1fr}}
 
 .relative-layout{display:grid;grid-template-columns:minmax(260px,.8fr) minmax(0,2fr);gap:30px;margin:18px 0}.relative-layout h3{margin-top:0;font-size:13px}.relative-charts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}.relative-mini{border:1px solid var(--line);border-radius:9px;padding:10px;min-width:0}.relative-mini h4{display:flex;justify-content:space-between;font-size:11px;margin:0 0 3px}.relative-mini svg{display:block;width:100%;height:145px}.relative-charts.single{grid-template-columns:1fr}.relative-charts.single svg{height:290px}.risk-panel .risk-divider{display:none}@media(max-width:1100px){.relative-layout{grid-template-columns:1fr}}@media(max-width:600px){.relative-charts{grid-template-columns:1fr}.relative-panel .section-head{flex-wrap:wrap}.relative-mini svg{height:180px}}
+
+#etfRallies .rise-toolbar[hidden]{display:none}
+#etfRallies .table-wrap{overflow-x:auto;margin:12px 0 18px}
+#etfRallies .chart-controls label{white-space:nowrap}
+
+#etfRallies .rally-symbols{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+#etfRallies .rally-symbols span{margin-right:4px}
+#etfRallies .rally-symbols button{border:1px solid #afc5be;border-radius:6px;background:white;color:#21443c;padding:8px 12px;cursor:pointer}
+#etfRallies .rally-symbols button[aria-pressed="true"]{background:#175c4d;border-color:#175c4d;color:white}
+#etfRallies .rally-matrix th,#etfRallies .rally-matrix td{vertical-align:middle}
+.rally-matrix small,.forward-plot small{display:block;font-weight:400;color:#506a66}
+.rally-matrix th[scope=row]{min-width:164px;max-width:250px;white-space:normal}
+.rally-matrix td button{min-width:80px;cursor:pointer;border:1px solid transparent;background:#f2f6f4;border-radius:6px;padding:5px 8px;color:#183f3a;font:inherit;font-weight:650}
+.rally-matrix td button[aria-pressed=true]{border-color:#19685e;background:#dbece7}
+#etfRallies .rise-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+#etfRallies .rise-speed{grid-column:1/-1}
+#etfRallies .rise-speed .rise-plot{max-width:900px;margin:auto}
+#etfRallies .forward-cases{overflow:auto;max-height:320px}
+#etfRallies .forward-cases table{min-width:515px}
+.forward-cases button{background:white;border:1px solid #d6e3df;border-left:4px solid;border-radius:4px;cursor:pointer;color:inherit;padding:4px}
+.forward-cases button[aria-pressed=true]{background:#e5efea}
+.forward-plot svg{display:block;width:100%;fill:#496461;font-size:12px}
+@media(max-width:950px){#etfRallies .rise-grid{grid-template-columns:minmax(0,1fr)}}

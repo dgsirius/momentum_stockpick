@@ -15,11 +15,13 @@
     ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'}[c]));
   const percent = value => value == null ? '—' : Number(value).toFixed(1) + '%';
   const find = name => panel.querySelector(`[data-breadth="${name}"]`);
-  const symbolSelect = find('symbol');
+  const symbolGroup = find('symbol');
+  let symbol = symbols[0];
   const range = find('range');
   let data = {};
-  symbolSelect.innerHTML = symbols.map(s => `<option>${esc(s)}</option>`).join('');
-  symbolSelect.hidden = symbols.length === 1;
+  symbolGroup.innerHTML = symbols.map(s =>
+    `<button type="button" data-symbol="${esc(s)}" aria-pressed="${s===symbol}">${esc(s)}</button>`).join('');
+  symbolGroup.hidden = symbols.length === 1;
 
   function renderChart(container, rows, symbol) {
     const W = 960, H = 240, L = 47, R = 22, T = 15, B = 31;
@@ -86,7 +88,9 @@
   }
 
   function render() {
-    const symbol = symbolSelect.value || symbols[0];
+    for (const button of symbolGroup.children) {
+      button.setAttribute('aria-pressed', String(button.dataset.symbol === symbol));
+    }
     const item = data[symbol] || {};
     const row = item.latest;
     find('table').innerHTML = symbols.map(s => {
@@ -125,10 +129,9 @@
   panel.addEventListener('click', event => {
     const button = event.target.closest('button[data-symbol]');
     if (!button) return;
-    symbolSelect.value = button.dataset.symbol;
+    symbol = button.dataset.symbol;
     render();
   });
-  symbolSelect.addEventListener('change', render);
   range.addEventListener('change', render);
   async function refresh() {
     try {

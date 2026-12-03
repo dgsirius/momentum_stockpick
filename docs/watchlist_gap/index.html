@@ -322,7 +322,7 @@
       <div id="sessions" class="sessions"></div><div id="alerts" class="alert-grid"></div>
     </section>
     <section class="stats" aria-label="缺口统计概览">
-      <button class="stat selected" data-filter="all" aria-pressed="true"><span>监控标的池</span><strong id="total">—</strong><small id="counts">港股 · 美股 · 韩股</small><small id="types">股票 — · 普通 ETF —</small></button>
+      <button class="stat selected" data-filter="all" aria-pressed="true"><span>监控标的池</span><strong id="total">—</strong><small id="counts">港股 · 美股 · 韩股</small><small id="types">股票 — · ETF —</small></button>
       <div class="signal-stack" role="group" aria-label="向上缺口筛选">
         <button class="stat signal-stat" data-filter="new-up" aria-pressed="false" title="筛选最近已收盘交易日新形成向上缺口的标的"><span class="signal-row"><span>↑ 最新向上</span><strong class="up-text" id="latest-up">—</strong></span><small>最近已收盘交易日</small></button>
         <button class="stat signal-stat" data-filter="run-up" aria-pressed="false" title="筛选最新连续缺口方向为向上的标的"><span class="signal-row"><span>↑ 连续向上</span><strong class="up-text" id="run-up-count">—</strong></span><small>最近一组未补缺口</small></button>
@@ -349,7 +349,7 @@
     </section>
     <div class="list-meta"><span id="result-count"></span><span id="list-note">全部显示 · 手动置顶优先 · 连续缺口数量从多到少</span></div>
     <div id="pin-feedback" class="pin-feedback" role="status" aria-live="polite"></div>
-    <div class="table-shell"><table class="stock-table"><thead><tr><th>股票 / ETF</th><th>有效日 K</th><th>最新收盘</th><th>向上未补</th><th>向下未补</th><th id="run-heading" aria-sort="descending" title="从最近的未回补缺口往前计数，遇到反方向停止；无缺口日不打断"><button type="button" class="sort-button" id="sort-run" aria-label="按最新连续缺口数量从多到少排序">最新连续缺口 <span aria-hidden="true">↓</span></button></th><th>最新交易日提醒</th><th>详情</th></tr></thead><tbody id="stocks"></tbody></table><div id="empty" class="empty" hidden></div></div>
+    <div class="table-shell"><table class="stock-table"><thead><tr><th>股票 / ETF</th><th>有效日 K</th><th>最新收盘</th><th>向上未回补缺口数</th><th>向下未回补缺口数</th><th id="run-heading" aria-sort="descending" title="从最近的未回补缺口往前计数，遇到反方向停止；无缺口日不打断"><button type="button" class="sort-button" id="sort-run" aria-label="按最新连续缺口数量从多到少排序">最新连续缺口 <span aria-hidden="true">↓</span></button></th><th>最新交易日提醒</th><th>详情</th></tr></thead><tbody id="stocks"></tbody></table><div id="empty" class="empty" hidden></div></div>
     <section id="detail" class="detail" aria-label="标的缺口详情" hidden>
       <div class="detail-heading"><div><div class="eyebrow">DAILY CANDLES · FORWARD ADJUSTED</div><h2 id="detail-title"></h2><p id="detail-meta"></p></div><div class="gap-legend"><span class="up-text">━ 向上剩余缺口</span><span class="down-text">━ 向下剩余缺口</span></div></div>
       <div id="chart"></div><p id="detail-note" class="detail-note"></p>
@@ -367,8 +367,7 @@
       <p>每只标的名称下方可手动置顶或取消置顶。设置独立保存在本机，刷新行情、重新打开页面或重启服务后仍保留，直到手动取消。置顶标的在“全部”和所属市场中优先排列；多只置顶标的之间按连续缺口数量从多到少排列。置顶标的仍需符合当前筛选条件。</p>
       <p>向上、向下各有两个筛选按钮：上方“最新”筛选最近已收盘交易日新形成缺口的标的，下方“连续”筛选最近一组未回补缺口的方向；按钮数字为符合条件的标的数量，随市场、统计窗口和搜索联动。四种条件单选，再次点击已选按钮或点击“监控标的池”恢复全部。顶部提醒随筛选同步更新。</p>
       <p>列表一次显示全部符合筛选条件的标的，不分页。默认按连续缺口数量从多到少排列，也可点击“最新连续缺口 ↓”表头应用该排序。手动置顶优先级最高；置顶组内和其他标的分别按数量降序排列，数量相同时按代码排序。</p>
-      <p>本页独立从 OpenD「港股、美股」自选分组同步全部股票，不设市值门槛；韩股固定纳入三星电子与 SK 海力士。同时纳入普通正向、非杠杆 ETF。每次刷新本页都会同步自选股票和 ETF，无需先刷新估值看板。“自选股长期估值”继续使用自己的市值门槛。</p>
-      <p>按 OpenD 返回的 STOCK、ETF 类型区分股票与基金；ETF 分支继续排除杠杆、反向 ETF、ETN 及已核实的非 ETF 产品，排除清单列明原因。ETF 分类结合产品名称及已核实的发行人信息。OpenD 归为 STOCK 的标的（包括 DXYZ）随全部自选股票纳入。</p>
+      <p>监控池固定为 2026-11-20 保留的置顶标的，加上半导体、纳指 100、标普 500、道琼斯、生物科技、黄金、中国大盘股及罗素 2000 的八只非杠杆正向 ETF。置顶按钮用于调整显示顺序。</p>
       <p>港美股使用 OpenD 常规交易时段、前复权 OHLC；韩股使用 Yahoo Finance，并用同一复权因子调整开高低收，统一至最新已收盘价格基准。每次重新取完整窗口，不混用不同复权基准的旧 K 线。</p>
       <p>个别源日 K 的开盘或收盘价超出原高低价时，将高低范围扩大至开高低收四价包络，避免制造假缺口；相关股票的详情与数据提示会列明修正根数。缺失或无效价格不跨日拼接。</p>
       <p>最新提醒以每个市场最近已收盘交易日为准。港美股使用 OpenD 交易日历，处理节假日、半日市及美东夏令时；港股包含收市竞价。收盘后留 1 分钟才纳入当日日 K。韩股以 KOSPI 实际交易日期配合首尔收盘时刻及公开市场状态校验。盘中 K 线不参与形成、回补或提醒。</p>

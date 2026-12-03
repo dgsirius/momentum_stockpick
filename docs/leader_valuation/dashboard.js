@@ -44,6 +44,10 @@
     return [...selected].sort((a,b)=>a-b).map(i=>points[i]);
   }
   function plot(m, kind, stock) {
+    if(data.history_version&&!Array.isArray(m.history)){
+      if(stock.historyError)return `<button type="button" data-retry-history="${esc(stock.code)}">历史曲线加载失败 · 重试</button>`;
+      return '<div class="no-data">正在加载历史曲线…</div>';
+    }
     const points=(m.history||[]).filter(p=>p[0]), valid=points.filter(p=>finite(p[1])&&p[1]>0);
     if(!valid.length) return '<div class="no-data">暂无有效历史估值<br>当前值与缺失原因会单独显示</div>';
     const log=$('log').checked, trans=v=>log?Math.log(v):v;
@@ -102,17 +106,49 @@
       return a.code.localeCompare(b.code);
     });
   }
+  const waiting=new WeakSet();
+  async function loadHistories(rows){
+    const snapshot=data;
+    if(!snapshot.history_version)return;
+    const missing=rows.filter(row=>!waiting.has(row) && !row.historyError &&
+      ['pe','pb'].some(kind=>row[kind]&&!Array.isArray(row[kind].history)));
+    if(!missing.length)return;
+    missing.forEach(row=>waiting.add(row));
+    try{
+      const query=new URLSearchParams({version:snapshot.history_version,codes:missing.map(row=>row.code).join(',')});
+      const response=await fetch('/api/leader-valuation/histories?'+query);
+      if(data!==snapshot)return;
+      if(response.status===409){await load();return}
+      if(!response.ok)throw Error('历史曲线读取失败');
+      const histories=await response.json();
+      for(const row of missing){
+        for(const kind of ['pb','pe']){
+          if(row[kind]){
+            const series=histories[row.code]?.[kind];
+            if(!Array.isArray(series))throw Error('历史曲线数据不完整');
+            row[kind].history=series;
+          }
+        }
+      }
+    }catch(e){for(const row of missing)row.historyError=e.message}
+    finally{missing.forEach(row=>waiting.delete(row));if(data===snapshot)render()}
+  }
+  $('cards').addEventListener('click',event=>{
+    const retry=event.target.closest('[data-retry-history]');
+    if(retry){const row=data.rows.find(r=>r.code===retry.dataset.retryHistory);if(row){delete row.historyError;render()}}
+  });
   function render(){
     charts.clear();$('tooltip').hidden=true;
     const rows=filtered(),pages=Math.max(1,Math.ceil(rows.length/pageSize));page=Math.max(1,Math.min(page,pages));
     $('result-count').textContent=`${market==='ALL'?'全部市场':marketName[market]} · ${rows.length} 只股票${valuation==='all'?'':' · '+valuationLabel[valuation]} · 最长 20 年`;
     $('cards').innerHTML=rows.length?rows.slice((page-1)*pageSize,page*pageSize).map(r=>`<article class="stock"><div class="stock-heading"><div class="identity"><span class="market ${r.market}">${marketName[r.market]}</span><div><h2><a href="${esc(r.source_url)}" target="_blank" rel="noreferrer">${esc(r.name)}</a></h2><div class="ticker">${esc(r.code)}${r.stale?' · 缓存数据':''}</div></div></div><div class="cap">${capText(r)}<small>市值更新 ${esc(stamp(r.market_cap_as_of))} · ${sourceClock(r)}</small></div></div><div class="charts">${metricHtml(r,'pb')}${metricHtml(r,'pe')}</div>${r.note?`<div class="stock-note">${esc(r.note)}</div>`:''}</article>`).join(''):`<div class="empty">${data.rows.length?'没有匹配的股票，请调整筛选条件。':'尚无估值数据。点击“刷新自选池与估值”开始获取。'}</div>`;
+    loadHistories(rows.slice((page-1)*pageSize,page*pageSize));
     $('page-info').textContent=`第 ${page} / ${pages} 页`;$('previous').disabled=page<=1;$('next').disabled=page>=pages;
     document.querySelectorAll('[data-market]').forEach(button=>{button.classList.toggle('selected',button.dataset.market===market);button.setAttribute('aria-pressed',String(button.dataset.market===market));button.querySelector('span').textContent=button.dataset.market==='ALL'?data.rows.length:data.counts[button.dataset.market]||0;});
     document.querySelectorAll('[data-valuation]').forEach(button=>{const selected=button.dataset.valuation===valuation;button.classList.toggle('selected',selected);button.setAttribute('aria-pressed',String(selected));});
   }
   async function load(){
-    const response=await fetch('valuation_data.json?ts='+Date.now(),{cache:'no-store'});if(!response.ok)throw new Error(`数据读取失败 (${response.status})`);
+    const response=await fetch(local?'/api/leader-valuation/summary':'valuation_data.json',{cache:'no-store'});if(!response.ok)throw new Error(`数据读取失败 (${response.status})`);
     const next=await response.json();if(!Array.isArray(next.rows))throw new Error('数据格式不正确，保留当前页面');data=next;
     $('total').textContent=data.rows.length;$('counts').textContent=`港股 ${data.counts.HK||0} · 美股 ${data.counts.US||0} · 韩股 ${data.counts.KR||0}`;
     for(const kind of ['pb','pe'])$(''+kind+'-low').textContent=data.rows.filter(r=>lowValuation(r,kind)).length+' 只';
@@ -129,7 +165,10 @@
       const s=await response.json();running=s.state==='running';$('refresh').disabled=running;$('job').hidden=!running;
       if(running){$('job-message').textContent=s.message||'正在刷新';$('job-count').textContent=s.total?`${s.done} / ${s.total}`:'';$('job-progress').value=s.total?100*s.done/s.total:0;}
       if(s.state==='failed')showError('刷新失败：'+s.message+'。上次成功数据已保留，可重试。');
-      if(s.state==='complete'&&s.updated_at!==completedAt){completedAt=s.updated_at;await load();$('error').hidden=true;}
+      if(s.state==='complete'&&s.updated_at!==completedAt){
+        if(!s.started_at||data.started_at!==s.started_at)await load();
+        completedAt=s.updated_at;$('error').hidden=true;
+      }
     }catch(error){showError(error.message+'。刷新页面仍可查看已缓存数据。');$('refresh').disabled=false;}
     clearTimeout(pollTimer);pollTimer=setTimeout(status,running?2500:15000);
   }
