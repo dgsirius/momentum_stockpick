@@ -28,3 +28,12 @@
 .forward-cases button[aria-pressed=true]{background:#e5efea}
 .forward-plot svg{display:block;width:100%;fill:#496461;font-size:12px}
 @media(max-width:950px){#etfRallies .rise-grid{grid-template-columns:minmax(0,1fr)}}
+
+.ratio-control{display:flex;gap:22px;flex-wrap:wrap;margin:12px 0}
+.ratio-control label{flex:1 1 160px;color:var(--muted);font-size:13px}
+.ratio-control output{font-variant-numeric:tabular-nums;color:var(--ink)}
+.ratio-control input{display:block;width:100%;accent-color:var(--teal)}
+.ratio-heading{display:flex;align-items:baseline;gap:12px}
+.ratio-heading strong{font-variant-numeric:tabular-nums}
+.ratio-panel svg{display:block;width:100%;height:170px}
+.ratio-panel svg text{fill:#617578;font:11px system-ui}

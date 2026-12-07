@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T15:19:02",
+  "generated_at": "2026-12-07T23:05:07",
   "variant_name": "ER 3/8/20 (100B Top5 双周 Top50 Buffer)",
   "variant_slug": "er_3_8_20_100b_top5_biweekly_top50",
   "universe_mode": "current_and_planned",
@@ -9,67 +9,17 @@
   "historical_buy_count": 0,
   "ticker_count": 7,
   "risk_high_count": 3,
-  "backtest_period": "验证期 2025-12-02 至 2026-12-02",
-  "training_period": "训练期 2021-12-02 至 2025-12-01",
+  "backtest_period": "验证期 2025-12-04 至 2026-12-04",
+  "training_period": "训练期 2021-12-04 至 2025-12-03",
   "validation_method": "参数仅在训练期选择，胜率和平均收益来自随后一年验证期",
   "strategy_summary": {
     "stop_atr": 2.0,
     "take_atr": 1.5,
     "trades": 369,
     "win_rate": 0.5664,
-    "avg_return": 0.0029
+    "avg_return": 0.0028
   },
   "rows": [
-    {
-      "ticker": "US.CMCSA",
-      "name": "康卡斯特",
-      "sources": [
-        "当前持仓"
-      ],
-      "source_count": 1,
-      "weight": 0.2070939988,
-      "market_value": 262559.0907503333,
-      "status": "ok",
-      "latest_date": "2026-12-02",
-      "close": 25.29,
-      "score": 68,
-      "rating": "3.5分",
-      "action": "多头观察 / 轻仓试探",
-      "risk_level": "高",
-      "risk_reasons": [
-        "MACD动能转弱"
-      ],
-      "cap_reason": null,
-      "parts": {
-        "trend": 35,
-        "macd": 12,
-        "kdj": 5,
-        "volume": 6,
-        "atr": 10
-      },
-      "texts": {
-        "trend": "趋势35/40，EMA多头排列",
-        "macd": "MACD12/25，零轴上方动能占优",
-        "kdj": "KDJ5/10，节奏未见明确背离",
-        "volume": "量能6/15，量价确认不足",
-        "atr": "ATR10/10，执行位置可接受"
-      },
-      "atr": 0.6104,
-      "stop_loss": 24.0693,
-      "take_profit": 26.2055,
-      "add_price": 24.3052,
-      "invalidation": 23.3896,
-      "stop_pct": 0.0507,
-      "take_pct": 0.0362,
-      "exit_strategy": {
-        "stop_atr": 2.0,
-        "take_atr": 1.5,
-        "trades": 28,
-        "win_rate": 0.25,
-        "avg_return": -0.0199,
-        "validation": true
-      }
-    },
     {
       "ticker": "US.SPY",
       "name": "SPY",
@@ -80,43 +30,97 @@
       "weight": null,
       "market_value": null,
       "status": "ok",
-      "latest_date": "2026-12-02",
-      "close": 738.86,
-      "score": 63,
-      "rating": "3.5分",
-      "action": "多头观察 / 轻仓试探",
+      "latest_date": "2026-12-04",
+      "close": 728.08,
+      "score": 41,
+      "rating": "2分",
+      "action": "不交易",
       "risk_level": "高",
       "risk_reasons": [
-        "跌破EMA55"
+        "评分低于52",
+        "跌破EMA55",
+        "ATR赔率位置差"
       ],
       "cap_reason": null,
       "parts": {
-        "trend": 24,
-        "macd": 15,
-        "kdj": 8,
-        "volume": 6,
-        "atr": 10
+        "trend": 17,
+        "macd": 13,
+        "kdj": 7,
+        "volume": 2,
+        "atr": 2
       },
       "texts": {
-        "trend": "趋势24/40，均线结构偏震荡或转弱",
-        "macd": "MACD15/25，仍处修复或弱势区",
-        "kdj": "KDJ8/10，节奏未见明确背离",
-        "volume": "量能6/15，量价确认不足",
-        "atr": "ATR10/10，执行位置可接受"
+        "trend": "趋势17/40，均线结构偏震荡或转弱",
+        "macd": "MACD13/25，仍处修复或弱势区",
+        "kdj": "KDJ7/10，节奏未见明确背离",
+        "volume": "量能2/15，量价确认不足",
+        "atr": "ATR2/10，追价风险偏高"
       },
-      "atr": 15.5945,
-      "stop_loss": 707.6711,
-      "take_profit": 762.2517,
-      "add_price": 694.5472,
-      "invalidation": 671.1555,
-      "stop_pct": 0.0441,
-      "take_pct": 0.0317,
+      "atr": 15.5702,
+      "stop_loss": 696.9397,
+      "take_profit": 751.4353,
+      "add_price": 694.5351,
+      "invalidation": 671.1798,
+      "stop_pct": 0.0447,
+      "take_pct": 0.0321,
       "exit_strategy": {
         "stop_atr": 2.0,
         "take_atr": 1.5,
-        "trades": 92,
-        "win_rate": 0.5217,
+        "trades": 90,
+        "win_rate": 0.5111,
         "avg_return": -0.0007,
+        "validation": true
+      }
+    },
+    {
+      "ticker": "US.CMCSA",
+      "name": "康卡斯特",
+      "sources": [
+        "当前持仓"
+      ],
+      "source_count": 1,
+      "weight": 0.2026333227,
+      "market_value": 253838.26685827,
+      "status": "ok",
+      "latest_date": "2026-12-04",
+      "close": 24.45,
+      "score": 39,
+      "rating": "1分",
+      "action": "不交易 / 空头观察",
+      "risk_level": "高",
+      "risk_reasons": [
+        "评分低于52",
+        "MACD动能转弱",
+        "ATR赔率位置差"
+      ],
+      "cap_reason": "长周期未翻多",
+      "parts": {
+        "trend": 18,
+        "macd": 12,
+        "kdj": 5,
+        "volume": 2,
+        "atr": 2
+      },
+      "texts": {
+        "trend": "趋势18/40，均线结构偏震荡或转弱",
+        "macd": "MACD12/25，零轴上方动能占优",
+        "kdj": "KDJ5/10，节奏未见明确背离",
+        "volume": "量能2/15，量价确认不足",
+        "atr": "ATR2/10，追价风险偏高"
+      },
+      "atr": 0.665,
+      "stop_loss": 23.6875,
+      "take_profit": 25.4475,
+      "add_price": 24.3525,
+      "invalidation": 23.355,
+      "stop_pct": 0.0322,
+      "take_pct": 0.0408,
+      "exit_strategy": {
+        "stop_atr": 2.0,
+        "take_atr": 1.5,
+        "trades": 28,
+        "win_rate": 0.2143,
+        "avg_return": -0.0265,
         "validation": true
       }
     },
@@ -130,43 +134,45 @@
       "weight": null,
       "market_value": null,
       "status": "ok",
-      "latest_date": "2026-12-02",
-      "close": 666.26,
-      "score": 60,
-      "rating": "3分",
-      "action": "持有观察",
+      "latest_date": "2026-12-04",
+      "close": 654.41,
+      "score": 39,
+      "rating": "1分",
+      "action": "不交易 / 空头观察",
       "risk_level": "高",
       "risk_reasons": [
-        "跌破EMA55"
+        "评分低于52",
+        "跌破EMA55",
+        "ATR赔率位置差"
       ],
       "cap_reason": "长周期未翻多",
       "parts": {
-        "trend": 21,
-        "macd": 15,
+        "trend": 14,
+        "macd": 13,
         "kdj": 8,
-        "volume": 6,
-        "atr": 10
+        "volume": 2,
+        "atr": 2
       },
       "texts": {
-        "trend": "趋势21/40，均线结构偏震荡或转弱",
-        "macd": "MACD15/25，仍处修复或弱势区",
+        "trend": "趋势14/40，均线结构偏震荡或转弱",
+        "macd": "MACD13/25，仍处修复或弱势区",
         "kdj": "KDJ8/10，节奏未见明确背离",
-        "volume": "量能6/15，量价确认不足",
-        "atr": "ATR10/10，执行位置可接受"
+        "volume": "量能2/15，量价确认不足",
+        "atr": "ATR2/10，追价风险偏高"
       },
-      "atr": 21.2142,
-      "stop_loss": 623.8317,
-      "take_profit": 698.0812,
-      "add_price": 616.8364,
-      "invalidation": 585.0151,
-      "stop_pct": 0.068,
-      "take_pct": 0.0478,
+      "atr": 21.2392,
+      "stop_loss": 611.9316,
+      "take_profit": 686.2688,
+      "add_price": 616.8489,
+      "invalidation": 584.9901,
+      "stop_pct": 0.0694,
+      "take_pct": 0.0487,
       "exit_strategy": {
         "stop_atr": 2.0,
         "take_atr": 1.5,
-        "trades": 85,
-        "win_rate": 0.5176,
-        "avg_return": -0.0006,
+        "trades": 83,
+        "win_rate": 0.5301,
+        "avg_return": -0.0003,
         "validation": true
       }
     },
@@ -177,38 +183,38 @@
         "当前持仓"
       ],
       "source_count": 1,
-      "weight": 0.2066878499,
-      "market_value": 262044.164754921,
+      "weight": 0.2026175397,
+      "market_value": 253818.4954892009,
       "status": "ok",
-      "latest_date": "2026-12-02",
-      "close": 173.62,
-      "score": 70,
+      "latest_date": "2026-12-04",
+      "close": 168.17,
+      "score": 69,
       "rating": "3.5分",
       "action": "多头观察 / 轻仓试探",
       "risk_level": "中",
       "risk_reasons": [],
       "cap_reason": "长周期未翻多",
       "parts": {
-        "trend": 29,
-        "macd": 24,
-        "kdj": 8,
-        "volume": 7,
-        "atr": 8
+        "trend": 26,
+        "macd": 22,
+        "kdj": 5,
+        "volume": 6,
+        "atr": 10
       },
       "texts": {
-        "trend": "趋势29/40，EMA多头排列",
-        "macd": "MACD24/25，零轴上方动能占优",
-        "kdj": "KDJ8/10，节奏未见明确背离",
-        "volume": "量能7/15，量价确认不足",
-        "atr": "ATR8/10，执行位置可接受"
+        "trend": "趋势26/40，EMA多头排列",
+        "macd": "MACD22/25，零轴上方动能占优",
+        "kdj": "KDJ5/10，节奏未见明确背离",
+        "volume": "量能6/15，量价确认不足",
+        "atr": "ATR10/10，执行位置可接受"
       },
-      "atr": 4.2136,
-      "stop_loss": 165.1928,
-      "take_profit": 177.1068,
-      "add_price": 157.6818,
-      "invalidation": 151.3614,
-      "stop_pct": 0.051,
-      "take_pct": 0.0201,
+      "atr": 4.439,
+      "stop_loss": 159.292,
+      "take_profit": 174.8285,
+      "add_price": 157.7945,
+      "invalidation": 151.136,
+      "stop_pct": 0.0557,
+      "take_pct": 0.0396,
       "exit_strategy": {
         "stop_atr": 2.0,
         "take_atr": 1.5,
@@ -225,12 +231,12 @@
         "当前持仓"
       ],
       "source_count": 1,
-      "weight": 0.1950861946,
-      "market_value": 247335.2882024425,
+      "weight": 0.1961572696,
+      "market_value": 245725.7310124049,
       "status": "ok",
-      "latest_date": "2026-12-02",
-      "close": 23.05,
-      "score": 64,
+      "latest_date": "2026-12-04",
+      "close": 22.9,
+      "score": 66,
       "rating": "3.5分",
       "action": "多头观察 / 轻仓试探",
       "risk_level": "中",
@@ -238,25 +244,25 @@
       "cap_reason": "长周期未翻多",
       "parts": {
         "trend": 22,
-        "macd": 20,
-        "kdj": 8,
+        "macd": 22,
+        "kdj": 6,
         "volume": 6,
-        "atr": 8
+        "atr": 10
       },
       "texts": {
         "trend": "趋势22/40，均线结构偏震荡或转弱",
-        "macd": "MACD20/25，零轴上方动能占优",
-        "kdj": "KDJ8/10，节奏未见明确背离",
+        "macd": "MACD22/25，零轴上方动能占优",
+        "kdj": "KDJ6/10，节奏未见明确背离",
         "volume": "量能6/15，量价确认不足",
-        "atr": "ATR8/10，执行位置可接受"
+        "atr": "ATR10/10，执行位置可接受"
       },
-      "atr": 0.5233,
-      "stop_loss": 22.0035,
-      "take_profit": 23.6216,
-      "add_price": 21.4916,
-      "invalidation": 20.7067,
-      "stop_pct": 0.0476,
-      "take_pct": 0.0248,
+      "atr": 0.5505,
+      "stop_loss": 21.7989,
+      "take_profit": 23.7258,
+      "add_price": 21.5053,
+      "invalidation": 20.6795,
+      "stop_pct": 0.0505,
+      "take_pct": 0.0361,
       "exit_strategy": {
         "stop_atr": 2.0,
         "take_atr": 1.5,
@@ -267,103 +273,103 @@
       }
     },
     {
-      "ticker": "US.SPOT",
-      "name": "Spotify Technology",
-      "sources": [
-        "当前持仓"
-      ],
-      "source_count": 1,
-      "weight": 0.1982213061,
-      "market_value": 251310.0631131599,
-      "status": "ok",
-      "latest_date": "2026-12-02",
-      "close": 634.8,
-      "score": 82,
-      "rating": "4.5分",
-      "action": "多头 / 观察回踩",
-      "risk_level": "低",
-      "risk_reasons": [],
-      "cap_reason": null,
-      "parts": {
-        "trend": 37,
-        "macd": 25,
-        "kdj": 5,
-        "volume": 7,
-        "atr": 8
-      },
-      "texts": {
-        "trend": "趋势37/40，EMA多头排列",
-        "macd": "MACD25/25，零轴上方动能占优",
-        "kdj": "KDJ5/10，节奏未见明确背离",
-        "volume": "量能7/15，量价确认不足",
-        "atr": "ATR8/10，执行位置可接受"
-      },
-      "atr": 19.535,
-      "stop_loss": 595.73,
-      "take_profit": 645.8075,
-      "add_price": 582.896,
-      "invalidation": 553.5935,
-      "stop_pct": 0.0656,
-      "take_pct": 0.0173,
-      "exit_strategy": {
-        "stop_atr": 2.0,
-        "take_atr": 1.5,
-        "trades": 41,
-        "win_rate": 0.7317,
-        "avg_return": 0.0195,
-        "validation": true
-      }
-    },
-    {
       "ticker": "US.VZ",
       "name": "Verizon",
       "sources": [
         "当前持仓"
       ],
       "source_count": 1,
-      "weight": 0.1957706975,
-      "market_value": 248203.1185722776,
+      "weight": 0.2007452212,
+      "market_value": 251473.0467341458,
       "status": "ok",
-      "latest_date": "2026-12-02",
-      "close": 47.82,
-      "score": 82,
+      "latest_date": "2026-12-04",
+      "close": 48.45,
+      "score": 89,
       "rating": "4.5分",
       "action": "多头 / 观察回踩",
       "risk_level": "低",
       "risk_reasons": [],
       "cap_reason": null,
       "parts": {
-        "trend": 35,
+        "trend": 38,
         "macd": 24,
         "kdj": 8,
+        "volume": 11,
+        "atr": 8
+      },
+      "texts": {
+        "trend": "趋势38/40，EMA多头排列",
+        "macd": "MACD24/25，零轴上方动能占优",
+        "kdj": "KDJ8/10，节奏未见明确背离",
+        "volume": "量能11/15，量价配合较好",
+        "atr": "ATR8/10，执行位置可接受"
+      },
+      "atr": 1.0333,
+      "stop_loss": 46.3834,
+      "take_profit": 49.8616,
+      "add_price": 45.5166,
+      "invalidation": 43.9667,
+      "stop_pct": 0.0446,
+      "take_pct": 0.0291,
+      "exit_strategy": {
+        "stop_atr": 2.0,
+        "take_atr": 1.5,
+        "trades": 77,
+        "win_rate": 0.8312,
+        "avg_return": 0.024,
+        "validation": true
+      }
+    },
+    {
+      "ticker": "US.SPOT",
+      "name": "Spotify Technology",
+      "sources": [
+        "当前持仓"
+      ],
+      "source_count": 1,
+      "weight": 0.1992625116,
+      "market_value": 249615.6600411304,
+      "status": "ok",
+      "latest_date": "2026-12-04",
+      "close": 630.52,
+      "score": 79,
+      "rating": "4分",
+      "action": "多头",
+      "risk_level": "低",
+      "risk_reasons": [],
+      "cap_reason": null,
+      "parts": {
+        "trend": 37,
+        "macd": 22,
+        "kdj": 5,
         "volume": 7,
         "atr": 8
       },
       "texts": {
-        "trend": "趋势35/40，EMA多头排列",
-        "macd": "MACD24/25，零轴上方动能占优",
-        "kdj": "KDJ8/10，节奏未见明确背离",
+        "trend": "趋势37/40，EMA多头排列",
+        "macd": "MACD22/25，零轴上方动能占优",
+        "kdj": "KDJ5/10，节奏未见明确背离",
         "volume": "量能7/15，量价确认不足",
         "atr": "ATR8/10，执行位置可接受"
       },
-      "atr": 0.9572,
-      "stop_loss": 45.9056,
-      "take_profit": 48.4986,
-      "add_price": 45.4786,
-      "invalidation": 44.0428,
-      "stop_pct": 0.0417,
-      "take_pct": 0.0142,
+      "atr": 19.4288,
+      "stop_loss": 591.6623,
+      "take_profit": 651.507,
+      "add_price": 582.8429,
+      "invalidation": 553.6997,
+      "stop_pct": 0.0657,
+      "take_pct": 0.0333,
       "exit_strategy": {
         "stop_atr": 2.0,
         "take_atr": 1.5,
-        "trades": 75,
-        "win_rate": 0.8267,
-        "avg_return": 0.0222,
+        "trades": 43,
+        "win_rate": 0.7209,
+        "avg_return": 0.0173,
         "validation": true
       }
     }
   ],
-  "input_version": "4edac30e172f86f88d9a",
+  "input_version": "abee4637a65fc36050b6",
   "input_fingerprint_version": 2,
   "cache_hit": false
 }
